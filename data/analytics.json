@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:45:50.567Z",
+  "generatedAt": "2026-11-29T13:11:42.129Z",
   "kpi": {
     "date": "2026-11-29",
     "totalOffers": 70,
@@ -1204,7 +1204,7 @@
         "avgPrice": 534392,
         "medianPricePerM2": 3207,
         "avgDaysOnMarket": 50,
-        "medianDaysOnMarket": 12,
+        "medianDaysOnMarket": 11,
         "topCities": [
           {
             "city": "WĄGROWIEC",
@@ -1429,20 +1429,48 @@
   },
   "competitorAgents": {
     "total": 761,
-    "private": 44,
-    "unknown": 596,
-    "knownAgent": 121,
+    "private": 66,
+    "unknown": 458,
+    "knownAgent": 237,
     "byAgency": [
       {
         "name": "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
-        "count": 27,
-        "totalValue": 10415360,
-        "isOurs": true
+        "count": 43,
+        "totalValue": 16986480,
+        "isOurs": true,
+        "variants": [
+          "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
+          "DAN - DOM Danuta Majchrzak"
+        ]
+      },
+      {
+        "name": "Nieruchomości Tectum",
+        "count": 35,
+        "totalValue": 19090011,
+        "isOurs": false
       },
       {
         "name": "Phinance S.A.",
         "count": 19,
         "totalValue": 6317421,
+        "isOurs": false
+      },
+      {
+        "name": "Phinance Nieruchomości",
+        "count": 18,
+        "totalValue": 5963845,
+        "isOurs": false
+      },
+      {
+        "name": "FWK Nieruchomości",
+        "count": 17,
+        "totalValue": 7383725,
+        "isOurs": false
+      },
+      {
+        "name": "Nieruchomości - FURMAN",
+        "count": 14,
+        "totalValue": 6078900,
         "isOurs": false
       },
       {
@@ -1458,9 +1486,9 @@
         "isOurs": false
       },
       {
-        "name": "Nieruchomości Tectum",
+        "name": "Biuro Obrotu Nieruchomościami Agnieszka Krzywonos",
         "count": 7,
-        "totalValue": 2755640,
+        "totalValue": 1814000,
         "isOurs": false
       },
       {
@@ -1476,9 +1504,15 @@
         "isOurs": false
       },
       {
-        "name": "Biuro Obrotu Nieruchomościami Agnieszka Krzywonos",
+        "name": "NIERUCHOMOŚCI APARTAMENT Sp. Z o. O.",
         "count": 5,
-        "totalValue": 1554000,
+        "totalValue": 5739000,
+        "isOurs": false
+      },
+      {
+        "name": "Metrohouse Poznań",
+        "count": 4,
+        "totalValue": 8040810,
         "isOurs": false
       },
       {
@@ -1488,9 +1522,27 @@
         "isOurs": false
       },
       {
+        "name": "Biuro Obrotu Nieruchomościami Izabela Polcyn",
+        "count": 3,
+        "totalValue": 600300,
+        "isOurs": false
+      },
+      {
         "name": "APARTIO nieruchomości Marcelina Piasecka-Witek ",
         "count": 2,
         "totalValue": 548000,
+        "isOurs": false
+      },
+      {
+        "name": "Goldberger Nieruchomości",
+        "count": 2,
+        "totalValue": 909000,
+        "isOurs": false
+      },
+      {
+        "name": "MUVON Nieruchomości",
+        "count": 2,
+        "totalValue": 398000,
         "isOurs": false
       },
       {
@@ -1527,18 +1579,6 @@
         "name": "Nieruchomości Renoma",
         "count": 2,
         "totalValue": 455400,
-        "isOurs": false
-      },
-      {
-        "name": "Goldberger Nieruchomości",
-        "count": 1,
-        "totalValue": 350000,
-        "isOurs": false
-      },
-      {
-        "name": "MUVON Nieruchomości",
-        "count": 1,
-        "totalValue": 199000,
         "isOurs": false
       },
       {
@@ -1653,6 +1693,48 @@
         "name": "Handom Nieruchomości",
         "count": 1,
         "totalValue": 117900,
+        "isOurs": false
+      },
+      {
+        "name": "PGN POLSKA",
+        "count": 1,
+        "totalValue": 989000,
+        "isOurs": false
+      },
+      {
+        "name": "BROKZ Nieruchomości",
+        "count": 1,
+        "totalValue": 780000,
+        "isOurs": false
+      },
+      {
+        "name": "Partners International",
+        "count": 1,
+        "totalValue": 699000,
+        "isOurs": false
+      },
+      {
+        "name": "CZAS NIERUCHOMOŚCI",
+        "count": 1,
+        "totalValue": 170000,
+        "isOurs": false
+      },
+      {
+        "name": "BON WINOGRADY",
+        "count": 1,
+        "totalValue": 225000,
+        "isOurs": false
+      },
+      {
+        "name": "VanDer Haus Nieruchomości",
+        "count": 1,
+        "totalValue": 165000,
+        "isOurs": false
+      },
+      {
+        "name": "Bylewscy Nieruchomości",
+        "count": 1,
+        "totalValue": 349000,
         "isOurs": false
       }
     ]
@@ -13285,6 +13367,65 @@
         {
           "name": "APARTIO nieruchomości Marcelina Piasecka-Witek ",
           "count": 2,
+          "isOurs": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "total": 761,
+      "private": 66,
+      "unknown": 458,
+      "knownAgent": 237,
+      "topAgencies": [
+        {
+          "name": "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
+          "count": 43,
+          "isOurs": true
+        },
+        {
+          "name": "Nieruchomości Tectum",
+          "count": 35,
+          "isOurs": false
+        },
+        {
+          "name": "Phinance S.A.",
+          "count": 19,
+          "isOurs": false
+        },
+        {
+          "name": "Phinance Nieruchomości",
+          "count": 18,
+          "isOurs": false
+        },
+        {
+          "name": "FWK Nieruchomości",
+          "count": 17,
+          "isOurs": false
+        },
+        {
+          "name": "Nieruchomości - FURMAN",
+          "count": 14,
+          "isOurs": false
+        },
+        {
+          "name": "SOHO Nieruchomości Katarzyna Wajnert",
+          "count": 8,
+          "isOurs": false
+        },
+        {
+          "name": "PRO.DOM NIERUCHOMOŚCI",
+          "count": 7,
+          "isOurs": false
+        },
+        {
+          "name": "Biuro Obrotu Nieruchomościami Agnieszka Krzywonos",
+          "count": 7,
+          "isOurs": false
+        },
+        {
+          "name": "Nieruchomości Furman oddz. Wągrowiec",
+          "count": 5,
           "isOurs": false
         }
       ]

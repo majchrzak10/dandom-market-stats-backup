@@ -1,7 +1,7 @@
 {
   "marta-janusz": {
     "agencyName": "DAN - DOM Danuta Majchrzak",
-    "fetchedAt": "2026-08-30T09:39:49.134Z"
+    "fetchedAt": "2026-11-29T13:06:41.679Z"
   },
   "magdalena-kogut": {
     "agencyName": "FWK Nieruchomości",
@@ -21,7 +21,7 @@
   },
   "agnieszka-mysiak": {
     "agencyName": "Nieruchomości Tectum",
-    "fetchedAt": "2026-08-30T09:37:43.417Z"
+    "fetchedAt": "2026-11-29T13:06:57.956Z"
   },
   "piotr-kloska": {
     "agencyName": "FREEDOM NIERUCHOMOŚCI",
@@ -29,7 +29,7 @@
   },
   "krystian-kedzia": {
     "agencyName": "FWK Nieruchomości",
-    "fetchedAt": "2026-08-30T09:40:46.442Z"
+    "fetchedAt": "2026-11-29T13:10:45.590Z"
   },
   "joanna-gruszka": {
     "agencyName": "Choiński Kroll Nieruchomości",
@@ -61,7 +61,7 @@
   },
   "agnieszka-krzywonos": {
     "agencyName": "Biuro Obrotu Nieruchomościami Agnieszka Krzywonos",
-    "fetchedAt": "2026-08-30T09:41:32.887Z"
+    "fetchedAt": "2026-11-29T13:11:20.782Z"
   },
   "mikolaj-rozanski": {
     "agencyName": "BON WINOGRADY",
@@ -113,7 +113,7 @@
   },
   "malgorzata-frost": {
     "agencyName": "PGN POLSKA",
-    "fetchedAt": "2026-08-30T09:38:38.820Z"
+    "fetchedAt": "2026-11-29T13:08:03.253Z"
   },
   "anna-bylewska": {
     "agencyName": "Bylewscy Nieruchomości",
@@ -142,5 +142,9 @@
   "filip-berger-2": {
     "agencyName": "Goldberger Nieruchomości",
     "fetchedAt": "2026-11-15T11:45:03.356Z"
+  },
+  "joanna-nowak-2": {
+    "agencyName": "FWK Nieruchomości",
+    "fetchedAt": "2026-11-29T13:10:10.297Z"
   }
 }
