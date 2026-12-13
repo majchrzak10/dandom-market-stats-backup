@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:01:02.828Z",
+  "generatedAt": "2026-12-13T22:02:45.472Z",
   "kpi": {
     "date": "2026-12-13",
     "totalOffers": 66,
@@ -710,7 +710,7 @@
           "DZIAŁKA": 86
         },
         "medianPrice": 301673,
-        "avgPrice": 558335,
+        "avgPrice": 558382,
         "medianPricePerM2": 3939,
         "avgDaysOnMarket": 176,
         "medianDaysOnMarket": 62,
@@ -751,7 +751,7 @@
           "DZIAŁKA": 85
         },
         "medianPrice": 300500,
-        "avgPrice": 569935,
+        "avgPrice": 569982,
         "medianPricePerM2": 3519,
         "avgDaysOnMarket": 175,
         "medianDaysOnMarket": 68,
@@ -792,7 +792,7 @@
           "DZIAŁKA": 74
         },
         "medianPrice": 335000,
-        "avgPrice": 667037,
+        "avgPrice": 667090,
         "medianPricePerM2": 3928,
         "avgDaysOnMarket": 175,
         "medianDaysOnMarket": 71,
@@ -833,7 +833,7 @@
           "DZIAŁKA": 71
         },
         "medianPrice": 325000,
-        "avgPrice": 688283,
+        "avgPrice": 688336,
         "medianPricePerM2": 4124,
         "avgDaysOnMarket": 183,
         "medianDaysOnMarket": 82,
@@ -874,7 +874,7 @@
           "DZIAŁKA": 79
         },
         "medianPrice": 299000,
-        "avgPrice": 671157,
+        "avgPrice": 671210,
         "medianPricePerM2": 3577,
         "avgDaysOnMarket": 182,
         "medianDaysOnMarket": 89,
@@ -915,7 +915,7 @@
           "DZIAŁKA": 76
         },
         "medianPrice": 299000,
-        "avgPrice": 687728,
+        "avgPrice": 687784,
         "medianPricePerM2": 3443,
         "avgDaysOnMarket": 189,
         "medianDaysOnMarket": 100,
@@ -956,7 +956,7 @@
           "DZIAŁKA": 78
         },
         "medianPrice": 288975,
-        "avgPrice": 602888,
+        "avgPrice": 602940,
         "medianPricePerM2": 3443,
         "avgDaysOnMarket": 183,
         "medianDaysOnMarket": 92,
@@ -997,7 +997,7 @@
           "DZIAŁKA": 80
         },
         "medianPrice": 301673,
-        "avgPrice": 563113,
+        "avgPrice": 563158,
         "medianPricePerM2": 4269,
         "avgDaysOnMarket": 165,
         "medianDaysOnMarket": 76,
@@ -1038,7 +1038,7 @@
           "DZIAŁKA": 82
         },
         "medianPrice": 296556,
-        "avgPrice": 586049,
+        "avgPrice": 586099,
         "medianPricePerM2": 3928,
         "avgDaysOnMarket": 168,
         "medianDaysOnMarket": 79,
@@ -1079,7 +1079,7 @@
           "INWESTYCJA": 4
         },
         "medianPrice": 299000,
-        "avgPrice": 579147,
+        "avgPrice": 579195,
         "medianPricePerM2": 4160,
         "avgDaysOnMarket": 161,
         "medianDaysOnMarket": 60,
@@ -1119,7 +1119,7 @@
           "DZIAŁKA": 75
         },
         "medianPrice": 299000,
-        "avgPrice": 542180,
+        "avgPrice": 542225,
         "medianPricePerM2": 4567,
         "avgDaysOnMarket": 146,
         "medianDaysOnMarket": 55,
@@ -1139,18 +1139,18 @@
         "key": "2026-10-29",
         "start": "2026-10-16",
         "end": "2026-10-29",
-        "total": 209,
-        "sale": 209,
+        "total": 210,
+        "sale": 210,
         "byCategory": {
           "MIESZKANIE": 92,
           "DOM": 45,
-          "DZIAŁKA": 72
+          "DZIAŁKA": 73
         },
-        "medianPrice": 305900,
-        "avgPrice": 560065,
-        "medianPricePerM2": 4582,
+        "medianPrice": 307181,
+        "avgPrice": 558921,
+        "medianPricePerM2": 4567,
         "avgDaysOnMarket": 161,
-        "medianDaysOnMarket": 62,
+        "medianDaysOnMarket": 63,
         "topCities": [
           {
             "city": "WĄGROWIEC",
@@ -1171,16 +1171,16 @@
         "key": "2026-11-12",
         "start": "2026-10-30",
         "end": "2026-11-12",
-        "total": 195,
-        "sale": 195,
+        "total": 196,
+        "sale": 196,
         "byCategory": {
           "MIESZKANIE": 86,
           "DOM": 46,
-          "DZIAŁKA": 63
+          "DZIAŁKA": 64
         },
-        "medianPrice": 326000,
-        "avgPrice": 513772,
-        "medianPricePerM2": 4596,
+        "medianPrice": 323000,
+        "avgPrice": 512783,
+        "medianPricePerM2": 4589,
         "avgDaysOnMarket": 171,
         "medianDaysOnMarket": 73,
         "topCities": [
@@ -1203,16 +1203,16 @@
         "key": "2026-11-26",
         "start": "2026-11-13",
         "end": "2026-11-26",
-        "total": 185,
-        "sale": 185,
+        "total": 186,
+        "sale": 186,
         "byCategory": {
           "MIESZKANIE": 85,
           "DOM": 44,
-          "DZIAŁKA": 56
+          "DZIAŁKA": 57
         },
         "medianPrice": 330000,
-        "avgPrice": 461064,
-        "medianPricePerM2": 4609,
+        "avgPrice": 460306,
+        "medianPricePerM2": 4603,
         "avgDaysOnMarket": 171,
         "medianDaysOnMarket": 87,
         "topCities": [
@@ -1235,16 +1235,16 @@
         "key": "2026-12-10",
         "start": "2026-11-27",
         "end": "2026-12-10",
-        "total": 177,
-        "sale": 177,
+        "total": 178,
+        "sale": 178,
         "byCategory": {
           "DOM": 47,
-          "DZIAŁKA": 53,
+          "DZIAŁKA": 54,
           "MIESZKANIE": 77
         },
-        "medianPrice": 351043,
-        "avgPrice": 549369,
-        "medianPricePerM2": 4904,
+        "medianPrice": 350522,
+        "avgPrice": 548081,
+        "medianPricePerM2": 4760,
         "avgDaysOnMarket": 165,
         "medianDaysOnMarket": 87,
         "topCities": [
@@ -1263,22 +1263,22 @@
         "key": "2026-12-24",
         "start": "2026-12-11",
         "end": "2026-12-24",
-        "total": 745,
-        "sale": 745,
+        "total": 746,
+        "sale": 746,
         "byCategory": {
-          "DOM": 232,
+          "DOM": 233,
           "DZIAŁKA": 253,
           "MIESZKANIE": 260
         },
-        "medianPrice": 346756,
-        "avgPrice": 575150,
-        "medianPricePerM2": 3017,
+        "medianPrice": 346731,
+        "avgPrice": 564443,
+        "medianPricePerM2": 3009,
         "avgDaysOnMarket": 51,
         "medianDaysOnMarket": 11,
         "topCities": [
           {
             "city": "WĄGROWIEC",
-            "count": 379
+            "count": 380
           },
           {
             "city": "ROGOŹNO",
@@ -1300,12 +1300,12 @@
         "beforeTracking": false
       }
     ],
-    "totalOffers": 1790
+    "totalOffers": 1792
   },
   "benchmark": {
     "competitor": {
       "source": "konkurencja",
-      "totalCompetitorOffers": 745,
+      "totalCompetitorOffers": 746,
       "comparison": [
         {
           "category": "MIESZKANIE",
@@ -1335,13 +1335,13 @@
           "category": "DOM",
           "city": "WĄGROWIEC",
           "ourCount": 7,
-          "competitorCount": 131,
+          "competitorCount": 132,
           "ourMedianPrice": 600000,
-          "competitorMedianPrice": 520000,
-          "priceDiffPct": 15.4,
+          "competitorMedianPrice": 509500,
+          "priceDiffPct": 17.8,
           "ourMedianPricePerM2": 5825,
-          "competitorMedianPricePerM2": 2767,
-          "pricePerM2DiffPct": 110.5
+          "competitorMedianPricePerM2": 2762,
+          "pricePerM2DiffPct": 110.9
         },
         {
           "category": "DOM",
@@ -1480,55 +1480,27 @@
     "sourceCounts": {
       "olx+otodom": 24,
       "otodom": 117,
-      "olx": 34,
-      "nieruchomosci-online+olx": 3,
-      "nieruchomosci-online": 567
+      "olx": 35,
+      "nieruchomosci-online+olx": 2,
+      "nieruchomosci-online": 568
     }
   },
   "competitorAgents": {
-    "total": 745,
-    "private": 62,
-    "unknown": 448,
-    "knownAgent": 235,
+    "total": 746,
+    "private": 46,
+    "unknown": 582,
+    "knownAgent": 118,
     "byAgency": [
       {
         "name": "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
-        "count": 40,
-        "totalValue": 16097280,
-        "isOurs": true,
-        "variants": [
-          "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
-          "DAN - DOM Danuta Majchrzak"
-        ]
-      },
-      {
-        "name": "Nieruchomości Tectum",
-        "count": 38,
-        "totalValue": 22059011,
-        "isOurs": false
-      },
-      {
-        "name": "Phinance Nieruchomości",
-        "count": 18,
-        "totalValue": 5966904,
-        "isOurs": false
-      },
-      {
-        "name": "FWK Nieruchomości",
-        "count": 17,
-        "totalValue": 7607725,
-        "isOurs": false
+        "count": 25,
+        "totalValue": 9910360,
+        "isOurs": true
       },
       {
         "name": "Phinance S.A.",
         "count": 16,
         "totalValue": 5395633,
-        "isOurs": false
-      },
-      {
-        "name": "Nieruchomości - FURMAN",
-        "count": 13,
-        "totalValue": 5557900,
         "isOurs": false
       },
       {
@@ -1538,21 +1510,15 @@
         "isOurs": false
       },
       {
+        "name": "Nieruchomości Tectum",
+        "count": 8,
+        "totalValue": 4730640,
+        "isOurs": false
+      },
+      {
         "name": "PRO.DOM NIERUCHOMOŚCI",
         "count": 8,
         "totalValue": 7743703,
-        "isOurs": false
-      },
-      {
-        "name": "Biuro Obrotu Nieruchomościami Agnieszka Krzywonos",
-        "count": 7,
-        "totalValue": 1814000,
-        "isOurs": false
-      },
-      {
-        "name": "NIERUCHOMOŚCI APARTAMENT Sp. Z o. O.",
-        "count": 7,
-        "totalValue": 6824000,
         "isOurs": false
       },
       {
@@ -1568,9 +1534,9 @@
         "isOurs": false
       },
       {
-        "name": "Metrohouse Poznań",
-        "count": 4,
-        "totalValue": 8040810,
+        "name": "Biuro Obrotu Nieruchomościami Agnieszka Krzywonos",
+        "count": 5,
+        "totalValue": 1554000,
         "isOurs": false
       },
       {
@@ -1589,18 +1555,6 @@
         "name": "APARTIO nieruchomości Marcelina Piasecka-Witek ",
         "count": 2,
         "totalValue": 548000,
-        "isOurs": false
-      },
-      {
-        "name": "Goldberger Nieruchomości",
-        "count": 2,
-        "totalValue": 909000,
-        "isOurs": false
-      },
-      {
-        "name": "Shark Nieruchomości",
-        "count": 2,
-        "totalValue": 2240000,
         "isOurs": false
       },
       {
@@ -1640,9 +1594,21 @@
         "isOurs": false
       },
       {
+        "name": "Goldberger Nieruchomości",
+        "count": 1,
+        "totalValue": 350000,
+        "isOurs": false
+      },
+      {
         "name": "PHU Karol Skoczeń",
         "count": 1,
         "totalValue": 435000,
+        "isOurs": false
+      },
+      {
+        "name": "Shark Nieruchomości",
+        "count": 1,
+        "totalValue": 1120000,
         "isOurs": false
       },
       {
@@ -1694,12 +1660,6 @@
         "isOurs": false
       },
       {
-        "name": "Anna Majchrzycka Nieruchomości dla Ciebie",
-        "count": 1,
-        "totalValue": 210000,
-        "isOurs": false
-      },
-      {
         "name": "Kuśnierska Nieruchomości",
         "count": 1,
         "totalValue": 180000,
@@ -1733,54 +1693,6 @@
         "name": "Intrum Spółka z ograniczoną odpowiedzialnością",
         "count": 1,
         "totalValue": 5920000,
-        "isOurs": false
-      },
-      {
-        "name": "BROKZ Nieruchomości",
-        "count": 1,
-        "totalValue": 780000,
-        "isOurs": false
-      },
-      {
-        "name": "PGN POLSKA",
-        "count": 1,
-        "totalValue": 989000,
-        "isOurs": false
-      },
-      {
-        "name": "Partners International",
-        "count": 1,
-        "totalValue": 699000,
-        "isOurs": false
-      },
-      {
-        "name": "CZAS NIERUCHOMOŚCI",
-        "count": 1,
-        "totalValue": 170000,
-        "isOurs": false
-      },
-      {
-        "name": "Biuro Obrotu Nieruchomościami Izabela Polcyn",
-        "count": 1,
-        "totalValue": 208000,
-        "isOurs": false
-      },
-      {
-        "name": "Bylewscy Nieruchomości",
-        "count": 1,
-        "totalValue": 349000,
-        "isOurs": false
-      },
-      {
-        "name": "VanDer Haus Nieruchomości",
-        "count": 1,
-        "totalValue": 165000,
-        "isOurs": false
-      },
-      {
-        "name": "BON WINOGRADY",
-        "count": 1,
-        "totalValue": 225000,
         "isOurs": false
       }
     ]
@@ -14186,39 +14098,19 @@
     },
     {
       "date": "2026-12-13",
-      "total": 745,
-      "private": 62,
-      "unknown": 448,
-      "knownAgent": 235,
+      "total": 746,
+      "private": 46,
+      "unknown": 582,
+      "knownAgent": 118,
       "topAgencies": [
         {
           "name": "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
-          "count": 40,
+          "count": 25,
           "isOurs": true
-        },
-        {
-          "name": "Nieruchomości Tectum",
-          "count": 38,
-          "isOurs": false
-        },
-        {
-          "name": "Phinance Nieruchomości",
-          "count": 18,
-          "isOurs": false
-        },
-        {
-          "name": "FWK Nieruchomości",
-          "count": 17,
-          "isOurs": false
         },
         {
           "name": "Phinance S.A.",
           "count": 16,
-          "isOurs": false
-        },
-        {
-          "name": "Nieruchomości - FURMAN",
-          "count": 13,
           "isOurs": false
         },
         {
@@ -14227,18 +14119,38 @@
           "isOurs": false
         },
         {
+          "name": "Nieruchomości Tectum",
+          "count": 8,
+          "isOurs": false
+        },
+        {
           "name": "PRO.DOM NIERUCHOMOŚCI",
           "count": 8,
           "isOurs": false
         },
         {
-          "name": "Biuro Obrotu Nieruchomościami Agnieszka Krzywonos",
-          "count": 7,
+          "name": "Nieruchomości Furman oddz. Wągrowiec",
+          "count": 6,
           "isOurs": false
         },
         {
-          "name": "NIERUCHOMOŚCI APARTAMENT Sp. Z o. O.",
-          "count": 7,
+          "name": "Nieruchomości Apartament Piła",
+          "count": 5,
+          "isOurs": false
+        },
+        {
+          "name": "Biuro Obrotu Nieruchomościami Agnieszka Krzywonos",
+          "count": 5,
+          "isOurs": false
+        },
+        {
+          "name": "Senger&Partners Nieruchomosci",
+          "count": 3,
+          "isOurs": false
+        },
+        {
+          "name": "Nieuchomości Apartament Nakło nad Notecią",
+          "count": 2,
           "isOurs": false
         }
       ]
