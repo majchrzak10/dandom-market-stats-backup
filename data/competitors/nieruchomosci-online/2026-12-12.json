@@ -38,7 +38,7 @@
       "street": "Kościuszki",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "DAN - DOM Danuta Majchrzak",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-aneksem-kuchennym/27025799.html"
     },
@@ -57,7 +57,7 @@
       "street": "Nad Nielbą",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m3,z-aneksem-kuchennym/27187345.html"
     },
@@ -76,7 +76,7 @@
       "street": "Libelta",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "DAN - DOM Danuta Majchrzak",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m3,z-oddzielna-kuchnia/27186841.html"
     },
@@ -95,7 +95,7 @@
       "street": "Dębińska",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m5,z-kuchnia-z-oknem/27148063.html"
     },
@@ -114,7 +114,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m2,z-aneksem-kuchennym/26931991.html"
     },
@@ -133,7 +133,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie-w-bloku-mieszkalnym,deweloperski/26931996.html"
     },
@@ -171,7 +171,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-aneksem-kuchennym/26931994.html"
     },
@@ -209,7 +209,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m2,z-aneksem-kuchennym/26931993.html"
     },
@@ -228,7 +228,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie-w-bloku-mieszkalnym,deweloperski/26932002.html"
     },
@@ -247,7 +247,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-aneksem-kuchennym/26931992.html"
     },
@@ -266,7 +266,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-aneksem-kuchennym/26931995.html"
     },
@@ -285,7 +285,7 @@
       "street": "Bobrownicka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "FWK Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m2,z-oddzielna-kuchnia/26437467.html"
     },
@@ -304,7 +304,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m2,z-aneksem-kuchennym/26932003.html"
     },
@@ -323,7 +323,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m3,z-aneksem-kuchennym/26931990.html"
     },
@@ -341,7 +341,7 @@
       "city": "Wągrowiec",
       "street": "Piaskowa",
       "province": "wielkopolskie",
-      "isPrivate": false,
+      "isPrivate": true,
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m2,z-aneksem-kuchennym/26923160.html"
@@ -361,7 +361,7 @@
       "street": "Klasztorna",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "DAN - DOM Danuta Majchrzak",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m3,z-aneksem-kuchennym/27045794.html"
     },
@@ -418,7 +418,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie-w-apartamentowcu,deweloperski/26931984.html"
     },
@@ -437,7 +437,7 @@
       "street": "Libelta",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości - FURMAN",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,na-sprzedaz/26116364.html"
     },
@@ -475,7 +475,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie-w-apartamentowcu,deweloperski/26932001.html"
     },
@@ -494,7 +494,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-aneksem-kuchennym/26931997.html"
     },
@@ -512,7 +512,7 @@
       "city": "Wągrowiec",
       "street": "Klasztorna",
       "province": "wielkopolskie",
-      "isPrivate": false,
+      "isPrivate": true,
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,nad-jeziorem/26916164.html"
@@ -551,7 +551,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m2,z-aneksem-kuchennym/26931983.html"
     },
@@ -570,7 +570,7 @@
       "street": "Bydgoska",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m3,z-aneksem-kuchennym/26851588.html"
     },
@@ -589,7 +589,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m2,z-aneksem-kuchennym/26931999.html"
     },
@@ -627,7 +627,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m3,z-aneksem-kuchennym/26931988.html"
     },
@@ -646,7 +646,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "NIERUCHOMOŚCI APARTAMENT Sp. Z o. O.",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-oddzielna-kuchnia/27169694.html"
     },
@@ -665,7 +665,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości - FURMAN",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,na-sprzedaz/26868192.html"
     },
@@ -684,7 +684,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-aneksem-kuchennym/26931989.html"
     },
@@ -703,7 +703,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości - FURMAN",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,na-sprzedaz/26443541.html"
     },
@@ -722,7 +722,7 @@
       "street": "Nad Nielbą",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Goldberger Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie-w-bloku-mieszkalnym,wysoki-standard/26781094.html"
     },
@@ -741,7 +741,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Biuro Obrotu Nieruchomościami Izabela Polcyn",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,na-sprzedaz/26924407.html"
     },
@@ -779,7 +779,7 @@
       "street": "Średnia",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "DAN - DOM Danuta Majchrzak",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-aneksem-kuchennym/26990926.html"
     },
@@ -817,7 +817,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m2,z-aneksem-kuchennym/25512613.html"
     },
@@ -855,7 +855,7 @@
       "street": "Jeżyka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "DAN - DOM Danuta Majchrzak",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-oddzielna-kuchnia/27036639.html"
     },
@@ -874,7 +874,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m3,z-aneksem-kuchennym/26931998.html"
     },
@@ -893,7 +893,7 @@
       "street": "Gnieźnieńska",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m3,z-aneksem-kuchennym/26980287.html"
     },
@@ -912,7 +912,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie-w-bloku-mieszkalnym,deweloperski/26932000.html"
     },
@@ -931,7 +931,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m2,z-aneksem-kuchennym/26931985.html"
     },
@@ -950,7 +950,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m2,z-aneksem-kuchennym/25447858.html"
     },
@@ -969,7 +969,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie-w-bloku-mieszkalnym,deweloperski/26931986.html"
     },
@@ -988,7 +988,7 @@
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Phinance Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m2,z-aneksem-kuchennym/26931987.html"
     },
@@ -1082,7 +1082,7 @@
       "city": "Wągrowiec",
       "street": "Jeżyka",
       "province": "wielkopolskie",
-      "isPrivate": false,
+      "isPrivate": true,
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-oddzielna-kuchnia/26921873.html"
@@ -1120,7 +1120,7 @@
       "city": "Wągrowiec",
       "street": "Grunwaldzka",
       "province": "wielkopolskie",
-      "isPrivate": false,
+      "isPrivate": true,
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-aneksem-kuchennym/27004394.html"
@@ -2811,7 +2811,7 @@
       "city": "Wągrowiec",
       "street": "",
       "province": "wielkopolskie",
-      "isPrivate": false,
+      "isPrivate": true,
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/27101144.html"
@@ -2850,7 +2850,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "NIERUCHOMOŚCI APARTAMENT Sp. Z o. O.",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/27183560.html"
     },
@@ -2869,7 +2869,7 @@
       "street": "Poznańska",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "BROKZ Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/27019866.html"
     },
@@ -2888,7 +2888,7 @@
       "street": "Skrajna",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "DAN - DOM Danuta Majchrzak",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/26969144.html"
     },
@@ -2926,7 +2926,7 @@
       "street": "Straszewska",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości - FURMAN",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/26118551.html"
     },
@@ -2964,7 +2964,7 @@
       "street": "Dębińska",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "DAN - DOM Danuta Majchrzak",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/27035510.html"
     },
@@ -2983,7 +2983,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Shark Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom-wolnostojacy,wysoki-standard/27013743.html"
     },
@@ -3059,7 +3059,7 @@
       "street": "Dębińska",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "DAN - DOM Danuta Majchrzak",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom-wolnostojacy,z-parkingiem/27035509.html"
     },
@@ -3078,7 +3078,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "PGN POLSKA",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/27177994.html"
     },
@@ -3097,7 +3097,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości - FURMAN",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/26118566.html"
     },
@@ -3116,7 +3116,7 @@
       "street": "Kraszewskiego",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości - FURMAN",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/26926209.html"
     },
@@ -3135,7 +3135,7 @@
       "street": "Kraszewskiego",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/26493578.html"
     },
@@ -3154,7 +3154,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "NIERUCHOMOŚCI APARTAMENT Sp. Z o. O.",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/umeblowany,dom-wolnostojacy/25264828.html"
     },
@@ -3173,7 +3173,7 @@
       "street": "Tuwima",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/umeblowany,dom-wolnostojacy/26995451.html"
     },
@@ -3230,7 +3230,7 @@
       "street": "Kcyńska",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości - FURMAN",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/27132372.html"
     },
@@ -3249,7 +3249,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/26942071.html"
     },
@@ -3306,7 +3306,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/25594767.html"
     },
@@ -3363,7 +3363,7 @@
       "street": "Wierzbowa",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości - FURMAN",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom-wolnostojacy,do-remontu/27022394.html"
     },
@@ -3400,7 +3400,7 @@
       "city": "Wągrowiec",
       "street": "",
       "province": "wielkopolskie",
-      "isPrivate": false,
+      "isPrivate": true,
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/27000539.html"
@@ -3420,7 +3420,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/26853870.html"
     },
@@ -3439,7 +3439,7 @@
       "street": "Przybyszewskiego",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/27152961.html"
     },
@@ -3458,7 +3458,7 @@
       "street": "Gnieźnieńska",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "BROKZ Nieruchomości",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom-wolnostojacy,do-remontu/26887897.html"
     },
@@ -3496,7 +3496,7 @@
       "street": "Orzechowa",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Partners International",
       "dateCreated": null,
       "href": "https://kobylec.nieruchomosci-online.pl/umeblowany,dom-wolnostojacy/26867032.html"
     },
@@ -3515,7 +3515,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "NIERUCHOMOŚCI APARTAMENT Sp. Z o. O.",
       "dateCreated": null,
       "href": "https://czekanowo.nieruchomosci-online.pl/dom-wolnostojacy,z-balkonem/26950102.html"
     },
@@ -3553,7 +3553,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://ochodza.nieruchomosci-online.pl/umeblowany,dom-wolnostojacy/27114639.html"
     },
@@ -3628,7 +3628,7 @@
       "city": "Ochodza",
       "street": "",
       "province": "wielkopolskie",
-      "isPrivate": false,
+      "isPrivate": true,
       "agencyName": null,
       "dateCreated": null,
       "href": "https://ochodza.nieruchomosci-online.pl/dom-wolnostojacy,wysoki-standard/26927339.html"
@@ -3648,7 +3648,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości - FURMAN",
       "dateCreated": null,
       "href": "https://ochodza.nieruchomosci-online.pl/dom,na-sprzedaz/26118558.html"
     },
@@ -3667,7 +3667,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://tarnowo-paluckie.nieruchomosci-online.pl/dom-wolnostojacy,podpiwniczony/27158375.html"
     },
@@ -3686,7 +3686,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://kaliska.nieruchomosci-online.pl/dom,na-sprzedaz/27114510.html"
     },
@@ -3705,7 +3705,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://krosno.nieruchomosci-online.pl/dom-wolnostojacy,z-balkonem/27139745.html"
     },
@@ -3724,7 +3724,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "NIERUCHOMOŚCI APARTAMENT Sp. Z o. O.",
       "dateCreated": null,
       "href": "https://wiatrowiec.nieruchomosci-online.pl/umeblowany,dom-wolnostojacy/26997958.html"
     },
@@ -3761,7 +3761,7 @@
       "city": "Przysieczyn",
       "street": "",
       "province": "wielkopolskie",
-      "isPrivate": false,
+      "isPrivate": true,
       "agencyName": null,
       "dateCreated": null,
       "href": "https://przysieczyn.nieruchomosci-online.pl/dom-wolnostojacy,z-garazem/27009988.html"
@@ -3800,7 +3800,7 @@
       "street": "Winogronowa",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "DAN - DOM Danuta Majchrzak",
       "dateCreated": null,
       "href": "https://kobylec.nieruchomosci-online.pl/dom,na-sprzedaz/26675608.html"
     },
@@ -3838,7 +3838,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "PGN POLSKA",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/26968373.html"
     },
@@ -5757,7 +5757,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dzialka,budowlana,pusta/26389961.html"
     },
@@ -5795,7 +5795,7 @@
       "street": "Rogozińska",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dzialka,pusta/26886714.html"
     },
@@ -5871,7 +5871,7 @@
       "street": "Gnieźnieńska",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "DAN - DOM Danuta Majchrzak",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dzialka,nad-jeziorem/27018083.html"
     },
@@ -5966,7 +5966,7 @@
       "street": "Dębińska",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dzialka,budowlana,ogrodzona/27165677.html"
     },
@@ -5985,7 +5985,7 @@
       "street": "Berdychowska",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dzialka,pusta/26403057.html"
     },
@@ -6004,7 +6004,7 @@
       "street": "Berdychowska",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości - FURMAN",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dzialka,na-sprzedaz/26625379.html"
     },
@@ -6042,7 +6042,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "DAN - DOM Danuta Majchrzak",
       "dateCreated": null,
       "href": "https://kaliska.nieruchomosci-online.pl/dzialka,na-sprzedaz/26924760.html"
     },
@@ -6061,7 +6061,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://przysieczyn.nieruchomosci-online.pl/dzialka,budowlana,ogrodzona/26562971.html"
     },
@@ -6080,7 +6080,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://dluga-wies.nieruchomosci-online.pl/dzialka,na-sprzedaz/26546473.html"
     },
@@ -6099,7 +6099,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://rgielsko.nieruchomosci-online.pl/dzialka,przy-lesie/27110396.html"
     },
@@ -6118,7 +6118,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "CZAS NIERUCHOMOŚCI",
       "dateCreated": null,
       "href": "https://ochodza.nieruchomosci-online.pl/dzialka,na-sprzedaz/26946927.html"
     },
@@ -6156,7 +6156,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "DAN - DOM Danuta Majchrzak",
       "dateCreated": null,
       "href": "https://kaliska.nieruchomosci-online.pl/dzialka,na-sprzedaz/25861231.html"
     },
@@ -6251,7 +6251,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://laziska.nieruchomosci-online.pl/dzialka,pusta/27119365.html"
     },
@@ -6270,7 +6270,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://przysieczyn.nieruchomosci-online.pl/dzialka,budowlana,pusta/26562972.html"
     },
@@ -6308,7 +6308,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://legowo.nieruchomosci-online.pl/dzialka,na-sprzedaz/26741218.html"
     },
@@ -6346,7 +6346,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "DAN - DOM Danuta Majchrzak",
       "dateCreated": null,
       "href": "https://laziska.nieruchomosci-online.pl/dzialka,budowlana,ogrodzona/25989217.html"
     },
@@ -6365,7 +6365,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://legowo.nieruchomosci-online.pl/dzialka,inwestycyjna,pusta/26075085.html"
     },
@@ -6384,7 +6384,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości - FURMAN",
       "dateCreated": null,
       "href": "https://kobylec.nieruchomosci-online.pl/dzialka,na-sprzedaz/26457410.html"
     },
@@ -6403,7 +6403,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Biuro Obrotu Nieruchomościami Izabela Polcyn",
       "dateCreated": null,
       "href": "https://bartodzieje.nieruchomosci-online.pl/dzialka,na-sprzedaz/26682835.html"
     },
@@ -6422,7 +6422,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://bartodzieje.nieruchomosci-online.pl/dzialka,pusta/25647408.html"
     },
@@ -6440,7 +6440,7 @@
       "city": "Długa Wieś",
       "street": "",
       "province": "wielkopolskie",
-      "isPrivate": false,
+      "isPrivate": true,
       "agencyName": null,
       "dateCreated": null,
       "href": "https://dluga-wies.nieruchomosci-online.pl/dzialka,ogrodzona/26920369.html"
@@ -6479,7 +6479,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://rgielsko.nieruchomosci-online.pl/dzialka,przy-lesie/27110374.html"
     },
@@ -6498,7 +6498,7 @@
       "street": "Kukułcza",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dzialka,pusta/26242237.html"
     },
@@ -8226,7 +8226,7 @@
       "city": "Wągrowiec",
       "street": "Straszewska",
       "province": "wielkopolskie",
-      "isPrivate": false,
+      "isPrivate": true,
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dzialka,budowlana,ogrodzona/2856209.html"
@@ -8245,7 +8245,7 @@
       "city": "Wągrowiec",
       "street": "",
       "province": "wielkopolskie",
-      "isPrivate": false,
+      "isPrivate": true,
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dzialka,budowlana,pusta/2687139.html"
@@ -8264,7 +8264,7 @@
       "city": "Wągrowiec",
       "street": "",
       "province": "wielkopolskie",
-      "isPrivate": false,
+      "isPrivate": true,
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dzialka,budowlana,w-gorach/2197191.html"
@@ -8283,7 +8283,7 @@
       "city": "Wągrowiec",
       "street": "Marcinkowo",
       "province": "wielkopolskie",
-      "isPrivate": false,
+      "isPrivate": true,
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dzialki,sprzedaz/1820411.html"
@@ -8302,7 +8302,7 @@
       "city": "Wągrowiec",
       "street": "Marcinkowo",
       "province": "wielkopolskie",
-      "isPrivate": false,
+      "isPrivate": true,
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dzialki,sprzedaz/1820331.html"
@@ -8435,7 +8435,7 @@
       "city": "Rogoźno",
       "street": "Seminarialna 36",
       "province": "wielkopolskie",
-      "isPrivate": false,
+      "isPrivate": true,
       "agencyName": null,
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/nowe-mieszkanie,osiedle-nowe-rogozno/27012334.html"
@@ -8454,7 +8454,7 @@
       "city": "Rogoźno",
       "street": "Seminarialna 36",
       "province": "wielkopolskie",
-      "isPrivate": false,
+      "isPrivate": true,
       "agencyName": null,
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/nowe-mieszkanie,osiedle-nowe-rogozno/27012338.html"
@@ -8493,7 +8493,7 @@
       "street": "Wojska Polskiego",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "FWK Nieruchomości",
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/mieszkanie,z-oddzielna-kuchnia/26840282.html"
     },
@@ -8512,7 +8512,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "FWK Nieruchomości",
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/mieszkanie,kawalerka,przy-lesie/27139296.html"
     },
@@ -8550,7 +8550,7 @@
       "street": "Osiedle Przemysława II",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "FWK Nieruchomości",
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/mieszkanie,m2,nad-jeziorem/27145702.html"
     },
@@ -8569,7 +8569,7 @@
       "street": "Kościuszki",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "FWK Nieruchomości",
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/mieszkanie-w-bloku-mieszkalnym,nad-jeziorem/27019121.html"
     },
@@ -8606,7 +8606,7 @@
       "city": "Rogoźno",
       "street": "Osiedle Przemysława II",
       "province": "wielkopolskie",
-      "isPrivate": false,
+      "isPrivate": true,
       "agencyName": null,
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/mieszkanie,m4,z-oddzielna-kuchnia/27003288.html"
@@ -8626,7 +8626,7 @@
       "street": "Wielka Poznańska",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "DAN - DOM Danuta Majchrzak",
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/mieszkanie,na-sprzedaz/26509355.html"
     },
@@ -8683,7 +8683,7 @@
       "street": "Kotlarska",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "FWK Nieruchomości",
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/mieszkanie,z-kuchnia-z-oknem/27048582.html"
     },
@@ -9633,7 +9633,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/dom-wolnostojacy,surowy-otwarty/26924293.html"
     },
@@ -9652,7 +9652,7 @@
       "street": "Norwida",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "FWK Nieruchomości",
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/umeblowany,dom-wolnostojacy/27170017.html"
     },
@@ -9709,7 +9709,7 @@
       "street": "Brzozowa",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "FWK Nieruchomości",
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/dom,na-sprzedaz/27052430.html"
     },
@@ -9728,7 +9728,7 @@
       "street": "Krzyżaniaka",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "FWK Nieruchomości",
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/dom,na-sprzedaz/26829195.html"
     },
@@ -9747,7 +9747,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "NIERUCHOMOŚCI APARTAMENT Sp. Z o. O.",
       "dateCreated": null,
       "href": "https://marlewo.nieruchomosci-online.pl/dom,na-sprzedaz/26610140.html"
     },
@@ -9766,7 +9766,7 @@
       "street": "Świerkowa",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "FWK Nieruchomości",
       "dateCreated": null,
       "href": "https://owczeglowy.nieruchomosci-online.pl/dom,na-sprzedaz/26994544.html"
     },
@@ -9785,7 +9785,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "NIERUCHOMOŚCI APARTAMENT Sp. Z o. O.",
       "dateCreated": null,
       "href": "https://gosciejewo.nieruchomosci-online.pl/dom-wolnostojacy,z-parkingiem/26829690.html"
     },
@@ -10412,7 +10412,7 @@
       "street": "Łąkowa",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości Tectum",
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/dzialka,pusta/26643007.html"
     },
@@ -10450,7 +10450,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości - FURMAN",
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/dzialka,pusta/22736839.html"
     },
@@ -10469,7 +10469,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "FWK Nieruchomości",
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/dzialka,budowlana,przy-lesie/26924675.html"
     },
@@ -10506,7 +10506,7 @@
       "city": "Rogoźno",
       "street": "",
       "province": "wielkopolskie",
-      "isPrivate": false,
+      "isPrivate": true,
       "agencyName": null,
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/dzialka,na-sprzedaz/27010548.html"
@@ -10526,7 +10526,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "FWK Nieruchomości",
       "dateCreated": null,
       "href": "https://welna.nieruchomosci-online.pl/dzialka,przy-lesie/26428527.html"
     },
@@ -10564,7 +10564,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "FWK Nieruchomości",
       "dateCreated": null,
       "href": "https://dziewcza-struga.nieruchomosci-online.pl/dzialka,inwestycyjna,przy-lesie/26277855.html"
     },
@@ -10583,7 +10583,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "FWK Nieruchomości",
       "dateCreated": null,
       "href": "https://gosciejewo.nieruchomosci-online.pl/dzialka,budowlana,przy-lesie/27148383.html"
     },
@@ -10602,7 +10602,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Biuro Obrotu Nieruchomościami Agnieszka Krzywonos",
       "dateCreated": null,
       "href": "https://boguniewo.nieruchomosci-online.pl/dzialka,budowlana,nad-jeziorem/27145215.html"
     },
@@ -10621,7 +10621,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Biuro Obrotu Nieruchomościami Agnieszka Krzywonos",
       "dateCreated": null,
       "href": "https://boguniewo.nieruchomosci-online.pl/dzialka,budowlana,pusta/27145214.html"
     },
@@ -10640,7 +10640,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Nieruchomości - FURMAN",
       "dateCreated": null,
       "href": "https://sierniki.nieruchomosci-online.pl/dzialka,nad-jeziorem/27122690.html"
     },
@@ -10659,7 +10659,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Metrohouse Poznań",
       "dateCreated": null,
       "href": "https://miedzylesie.nieruchomosci-online.pl/dzialka,na-sprzedaz/24826408.html"
     },
@@ -10678,7 +10678,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "FWK Nieruchomości",
       "dateCreated": null,
       "href": "https://garbatka.nieruchomosci-online.pl/dzialka,pusta/26840190.html"
     },
@@ -10697,7 +10697,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "DAN - DOM Danuta Majchrzak",
       "dateCreated": null,
       "href": "https://garbatka.nieruchomosci-online.pl/dzialka,inwestycyjna,ogrodzona/23030356.html"
     },
@@ -10716,7 +10716,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Metrohouse Poznań",
       "dateCreated": null,
       "href": "https://miedzylesie.nieruchomosci-online.pl/dzialka,nad-jeziorem/24826585.html"
     },
@@ -10754,7 +10754,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Bylewscy Nieruchomości",
       "dateCreated": null,
       "href": "https://grudna.nieruchomosci-online.pl/dzialka,budowlana,przy-lesie/26918440.html"
     },
@@ -10811,7 +10811,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "VanDer Haus Nieruchomości",
       "dateCreated": null,
       "href": "https://grudna.nieruchomosci-online.pl/dzialka,na-sprzedaz/26648304.html"
     },
@@ -10887,7 +10887,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Metrohouse Poznań",
       "dateCreated": null,
       "href": "https://miedzylesie.nieruchomosci-online.pl/dzialka,na-sprzedaz/24826718.html"
     },
@@ -10963,7 +10963,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "FWK Nieruchomości",
       "dateCreated": null,
       "href": "https://grudna.nieruchomosci-online.pl/dzialka,przy-lesie/26013531.html"
     },
@@ -10982,7 +10982,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "Metrohouse Poznań",
       "dateCreated": null,
       "href": "https://miedzylesie.nieruchomosci-online.pl/dzialka,nad-jeziorem/24826584.html"
     },
@@ -11001,7 +11001,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "FWK Nieruchomości",
       "dateCreated": null,
       "href": "https://gosciejewo.nieruchomosci-online.pl/dzialka,rolna,pusta/27151205.html"
     },
@@ -11020,7 +11020,7 @@
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
-      "agencyName": null,
+      "agencyName": "BON WINOGRADY",
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/dzialka,na-sprzedaz/25716858.html"
     },
