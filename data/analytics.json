@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T02:24:49.509Z",
+  "generatedAt": "2026-12-16T02:30:45.129Z",
   "kpi": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "totalOffers": 66,
     "sale": 63,
     "rent": 3,
@@ -997,7 +997,7 @@
           "DZIAŁKA": 81
         },
         "medianPrice": 300337,
-        "avgPrice": 561979,
+        "avgPrice": 561957,
         "medianPricePerM2": 4267,
         "avgDaysOnMarket": 166,
         "medianDaysOnMarket": 76,
@@ -1038,7 +1038,7 @@
           "DZIAŁKA": 83
         },
         "medianPrice": 296773,
-        "avgPrice": 584678,
+        "avgPrice": 584653,
         "medianPricePerM2": 3914,
         "avgDaysOnMarket": 168,
         "medianDaysOnMarket": 81,
@@ -1079,7 +1079,7 @@
           "INWESTYCJA": 4
         },
         "medianPrice": 299000,
-        "avgPrice": 577848,
+        "avgPrice": 577824,
         "medianPricePerM2": 4145,
         "avgDaysOnMarket": 161,
         "medianDaysOnMarket": 62,
@@ -1119,7 +1119,7 @@
           "DZIAŁKA": 76
         },
         "medianPrice": 299000,
-        "avgPrice": 541115,
+        "avgPrice": 541092,
         "medianPricePerM2": 4551,
         "avgDaysOnMarket": 147,
         "medianDaysOnMarket": 55,
@@ -1147,7 +1147,7 @@
           "DZIAŁKA": 74
         },
         "medianPrice": 305900,
-        "avgPrice": 557690,
+        "avgPrice": 557666,
         "medianPricePerM2": 4551,
         "avgDaysOnMarket": 161,
         "medianDaysOnMarket": 63,
@@ -1179,7 +1179,7 @@
           "DZIAŁKA": 65
         },
         "medianPrice": 320000,
-        "avgPrice": 511698,
+        "avgPrice": 511672,
         "medianPricePerM2": 4582,
         "avgDaysOnMarket": 171,
         "medianDaysOnMarket": 73,
@@ -1211,7 +1211,7 @@
           "DZIAŁKA": 58
         },
         "medianPrice": 330000,
-        "avgPrice": 459443,
+        "avgPrice": 459336,
         "medianPricePerM2": 4596,
         "avgDaysOnMarket": 172,
         "medianDaysOnMarket": 87,
@@ -1243,7 +1243,7 @@
           "MIESZKANIE": 77
         },
         "medianPrice": 348366,
-        "avgPrice": 545541,
+        "avgPrice": 545430,
         "medianPricePerM2": 4613,
         "avgDaysOnMarket": 169,
         "medianDaysOnMarket": 89,
@@ -1263,22 +1263,22 @@
         "key": "2026-12-24",
         "start": "2026-12-11",
         "end": "2026-12-24",
-        "total": 746,
-        "sale": 746,
+        "total": 744,
+        "sale": 744,
         "byCategory": {
           "DOM": 233,
           "DZIAŁKA": 253,
-          "MIESZKANIE": 260
+          "MIESZKANIE": 258
         },
         "medianPrice": 346731,
-        "avgPrice": 564847,
+        "avgPrice": 565332,
         "medianPricePerM2": 3009,
-        "avgDaysOnMarket": 51,
-        "medianDaysOnMarket": 10,
+        "avgDaysOnMarket": 49,
+        "medianDaysOnMarket": 8,
         "topCities": [
           {
             "city": "WĄGROWIEC",
-            "count": 380
+            "count": 378
           },
           {
             "city": "ROGOŹNO",
@@ -1300,18 +1300,18 @@
         "beforeTracking": false
       }
     ],
-    "totalOffers": 1794
+    "totalOffers": 1795
   },
   "benchmark": {
     "competitor": {
       "source": "konkurencja",
-      "totalCompetitorOffers": 746,
+      "totalCompetitorOffers": 744,
       "comparison": [
         {
           "category": "MIESZKANIE",
           "city": "WĄGROWIEC",
           "ourCount": 9,
-          "competitorCount": 134,
+          "competitorCount": 132,
           "ourMedianPrice": 265000,
           "competitorMedianPrice": 330000,
           "priceDiffPct": -19.7,
@@ -1478,16 +1478,16 @@
       ]
     },
     "sourceCounts": {
-      "olx+otodom": 25,
-      "otodom": 117,
-      "olx": 33,
+      "olx+otodom": 24,
+      "otodom": 118,
+      "olx": 31,
       "nieruchomosci-online+olx": 2,
       "nieruchomosci-online": 569
     }
   },
   "competitorAgents": {
-    "total": 746,
-    "private": 44,
+    "total": 744,
+    "private": 42,
     "unknown": 582,
     "knownAgent": 120,
     "byAgency": [
@@ -1524,7 +1524,7 @@
       {
         "name": "Nieruchomości Furman oddz. Wągrowiec",
         "count": 6,
-        "totalValue": 3326000,
+        "totalValue": 3321000,
         "isOurs": false
       },
       {
@@ -14213,6 +14213,65 @@
           "isOurs": false
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "total": 744,
+      "private": 42,
+      "unknown": 582,
+      "knownAgent": 120,
+      "topAgencies": [
+        {
+          "name": "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
+          "count": 25,
+          "isOurs": true
+        },
+        {
+          "name": "Phinance S.A.",
+          "count": 16,
+          "isOurs": false
+        },
+        {
+          "name": "SOHO Nieruchomości Katarzyna Wajnert",
+          "count": 10,
+          "isOurs": false
+        },
+        {
+          "name": "PRO.DOM NIERUCHOMOŚCI",
+          "count": 9,
+          "isOurs": false
+        },
+        {
+          "name": "Nieruchomości Tectum",
+          "count": 8,
+          "isOurs": false
+        },
+        {
+          "name": "Nieruchomości Furman oddz. Wągrowiec",
+          "count": 6,
+          "isOurs": false
+        },
+        {
+          "name": "Nieruchomości Apartament Piła",
+          "count": 5,
+          "isOurs": false
+        },
+        {
+          "name": "Biuro Obrotu Nieruchomościami Agnieszka Krzywonos",
+          "count": 5,
+          "isOurs": false
+        },
+        {
+          "name": "Senger&Partners Nieruchomosci",
+          "count": 3,
+          "isOurs": false
+        },
+        {
+          "name": "Nieuchomości Apartament Nakło nad Notecią",
+          "count": 2,
+          "isOurs": false
+        }
+      ]
     }
   ],
   "timeSeries": [
@@ -15487,6 +15546,12 @@
       "total": 66,
       "added": 0,
       "removed": 0
+    },
+    {
+      "date": "2026-12-16",
+      "total": 66,
+      "added": 0,
+      "removed": 0
     }
   ],
   "segmentation": {
@@ -16346,7 +16411,7 @@
       "listedAt": "2021-10-29",
       "lastModifiedAt": "2026-01-30",
       "firstSeenAt": "2026-03-24",
-      "daysOnMarket": 1873,
+      "daysOnMarket": 1874,
       "dataSource": "asari"
     },
     {
@@ -16358,7 +16423,7 @@
       "listedAt": "2023-07-05",
       "lastModifiedAt": "2026-11-02",
       "firstSeenAt": "2026-03-24",
-      "daysOnMarket": 1259,
+      "daysOnMarket": 1260,
       "dataSource": "asari"
     },
     {
@@ -16370,7 +16435,7 @@
       "listedAt": "2024-08-28",
       "lastModifiedAt": "2026-03-05",
       "firstSeenAt": "2026-03-24",
-      "daysOnMarket": 839,
+      "daysOnMarket": 840,
       "dataSource": "asari"
     },
     {
@@ -16382,7 +16447,7 @@
       "listedAt": "2025-04-22",
       "lastModifiedAt": "2026-01-30",
       "firstSeenAt": "2026-03-24",
-      "daysOnMarket": 602,
+      "daysOnMarket": 603,
       "dataSource": "asari"
     },
     {
@@ -16394,7 +16459,7 @@
       "listedAt": "2025-05-21",
       "lastModifiedAt": "2026-01-30",
       "firstSeenAt": "2026-03-24",
-      "daysOnMarket": 573,
+      "daysOnMarket": 574,
       "dataSource": "asari"
     },
     {
@@ -16406,7 +16471,7 @@
       "listedAt": "2025-05-21",
       "lastModifiedAt": "2026-01-30",
       "firstSeenAt": "2026-03-24",
-      "daysOnMarket": 573,
+      "daysOnMarket": 574,
       "dataSource": "asari"
     },
     {
@@ -16418,7 +16483,7 @@
       "listedAt": "2025-05-27",
       "lastModifiedAt": "2026-01-30",
       "firstSeenAt": "2026-03-24",
-      "daysOnMarket": 567,
+      "daysOnMarket": 568,
       "dataSource": "asari"
     },
     {
@@ -16430,7 +16495,7 @@
       "listedAt": "2025-07-17",
       "lastModifiedAt": "2026-01-30",
       "firstSeenAt": "2026-03-24",
-      "daysOnMarket": 516,
+      "daysOnMarket": 517,
       "dataSource": "asari"
     },
     {
@@ -16442,7 +16507,7 @@
       "listedAt": "2025-10-03",
       "lastModifiedAt": "2026-04-10",
       "firstSeenAt": "2026-03-24",
-      "daysOnMarket": 438,
+      "daysOnMarket": 439,
       "dataSource": "asari"
     },
     {
@@ -16454,7 +16519,7 @@
       "listedAt": "2025-10-22",
       "lastModifiedAt": "2026-01-30",
       "firstSeenAt": "2026-03-24",
-      "daysOnMarket": 419,
+      "daysOnMarket": 420,
       "dataSource": "asari"
     },
     {
@@ -16466,7 +16531,7 @@
       "listedAt": "2025-11-27",
       "lastModifiedAt": "2026-05-25",
       "firstSeenAt": "2026-03-24",
-      "daysOnMarket": 383,
+      "daysOnMarket": 384,
       "dataSource": "asari"
     },
     {
@@ -16478,7 +16543,7 @@
       "listedAt": "2026-01-12",
       "lastModifiedAt": "2026-03-06",
       "firstSeenAt": "2026-03-24",
-      "daysOnMarket": 337,
+      "daysOnMarket": 338,
       "dataSource": "asari"
     },
     {
@@ -16490,7 +16555,7 @@
       "listedAt": "2026-02-06",
       "lastModifiedAt": "2026-04-08",
       "firstSeenAt": "2026-03-24",
-      "daysOnMarket": 312,
+      "daysOnMarket": 313,
       "dataSource": "asari"
     },
     {
@@ -16502,7 +16567,7 @@
       "listedAt": "2026-03-10",
       "lastModifiedAt": "2026-03-10",
       "firstSeenAt": "2026-03-24",
-      "daysOnMarket": 280,
+      "daysOnMarket": 281,
       "dataSource": "asari"
     },
     {
@@ -16514,7 +16579,7 @@
       "listedAt": "2026-03-11",
       "lastModifiedAt": "2026-09-02",
       "firstSeenAt": "2026-03-24",
-      "daysOnMarket": 279,
+      "daysOnMarket": 280,
       "dataSource": "asari"
     },
     {
@@ -16526,7 +16591,7 @@
       "listedAt": "2026-03-30",
       "lastModifiedAt": "2026-10-21",
       "firstSeenAt": "2026-04-01",
-      "daysOnMarket": 260,
+      "daysOnMarket": 261,
       "dataSource": "asari"
     },
     {
@@ -16538,7 +16603,7 @@
       "listedAt": "2026-04-28",
       "lastModifiedAt": "2026-12-14",
       "firstSeenAt": "2026-04-28",
-      "daysOnMarket": 231,
+      "daysOnMarket": 232,
       "dataSource": "asari"
     },
     {
@@ -16550,7 +16615,7 @@
       "listedAt": "2026-04-29",
       "lastModifiedAt": "2026-06-08",
       "firstSeenAt": "2026-04-29",
-      "daysOnMarket": 230,
+      "daysOnMarket": 231,
       "dataSource": "asari"
     },
     {
@@ -16562,7 +16627,7 @@
       "listedAt": "2026-05-04",
       "lastModifiedAt": "2026-11-26",
       "firstSeenAt": "2026-05-05",
-      "daysOnMarket": 225,
+      "daysOnMarket": 226,
       "dataSource": "asari"
     },
     {
@@ -16574,7 +16639,7 @@
       "listedAt": "2026-05-06",
       "lastModifiedAt": "2026-11-16",
       "firstSeenAt": "2026-05-14",
-      "daysOnMarket": 223,
+      "daysOnMarket": 224,
       "dataSource": "asari"
     },
     {
@@ -16586,7 +16651,7 @@
       "listedAt": "2026-05-20",
       "lastModifiedAt": "2026-07-08",
       "firstSeenAt": "2026-05-22",
-      "daysOnMarket": 209,
+      "daysOnMarket": 210,
       "dataSource": "asari"
     },
     {
@@ -16598,7 +16663,7 @@
       "listedAt": "2026-05-21",
       "lastModifiedAt": "2026-07-29",
       "firstSeenAt": "2026-05-26",
-      "daysOnMarket": 208,
+      "daysOnMarket": 209,
       "dataSource": "asari"
     },
     {
@@ -16610,7 +16675,7 @@
       "listedAt": "2026-06-02",
       "lastModifiedAt": "2026-06-10",
       "firstSeenAt": "2026-06-10",
-      "daysOnMarket": 196,
+      "daysOnMarket": 197,
       "dataSource": "asari"
     },
     {
@@ -16622,7 +16687,7 @@
       "listedAt": "2026-06-03",
       "lastModifiedAt": "2026-08-07",
       "firstSeenAt": "2026-06-03",
-      "daysOnMarket": 195,
+      "daysOnMarket": 196,
       "dataSource": "asari"
     },
     {
@@ -16634,7 +16699,7 @@
       "listedAt": "2026-06-09",
       "lastModifiedAt": "2026-06-09",
       "firstSeenAt": "2026-06-09",
-      "daysOnMarket": 189,
+      "daysOnMarket": 190,
       "dataSource": "asari"
     },
     {
@@ -16644,9 +16709,9 @@
       "pricePln": 70840,
       "category": "DZIAŁKA",
       "listedAt": "2026-06-17",
-      "lastModifiedAt": "2026-06-22",
+      "lastModifiedAt": "2026-12-15",
       "firstSeenAt": "2026-06-22",
-      "daysOnMarket": 181,
+      "daysOnMarket": 182,
       "dataSource": "asari"
     },
     {
@@ -16658,7 +16723,7 @@
       "listedAt": "2026-06-17",
       "lastModifiedAt": "2026-06-22",
       "firstSeenAt": "2026-06-22",
-      "daysOnMarket": 181,
+      "daysOnMarket": 182,
       "dataSource": "asari"
     },
     {
@@ -16670,7 +16735,7 @@
       "listedAt": "2026-06-17",
       "lastModifiedAt": "2026-06-26",
       "firstSeenAt": "2026-06-26",
-      "daysOnMarket": 181,
+      "daysOnMarket": 182,
       "dataSource": "asari"
     },
     {
@@ -16682,7 +16747,7 @@
       "listedAt": "2026-06-22",
       "lastModifiedAt": "2026-07-09",
       "firstSeenAt": "2026-06-26",
-      "daysOnMarket": 176,
+      "daysOnMarket": 177,
       "dataSource": "asari"
     },
     {
@@ -16694,7 +16759,7 @@
       "listedAt": "2026-07-02",
       "lastModifiedAt": "2026-10-19",
       "firstSeenAt": "2026-07-02",
-      "daysOnMarket": 166,
+      "daysOnMarket": 167,
       "dataSource": "asari"
     },
     {
@@ -16706,7 +16771,7 @@
       "listedAt": "2026-07-07",
       "lastModifiedAt": "2026-11-20",
       "firstSeenAt": "2026-07-10",
-      "daysOnMarket": 161,
+      "daysOnMarket": 162,
       "dataSource": "asari"
     },
     {
@@ -16718,7 +16783,7 @@
       "listedAt": "2026-07-22",
       "lastModifiedAt": "2026-07-23",
       "firstSeenAt": "2026-07-22",
-      "daysOnMarket": 146,
+      "daysOnMarket": 147,
       "dataSource": "asari"
     },
     {
@@ -16730,7 +16795,7 @@
       "listedAt": "2026-07-28",
       "lastModifiedAt": "2026-08-10",
       "firstSeenAt": "2026-08-10",
-      "daysOnMarket": 140,
+      "daysOnMarket": 141,
       "dataSource": "asari"
     },
     {
@@ -16742,7 +16807,7 @@
       "listedAt": "2026-08-11",
       "lastModifiedAt": "2026-10-08",
       "firstSeenAt": "2026-08-12",
-      "daysOnMarket": 126,
+      "daysOnMarket": 127,
       "dataSource": "asari"
     },
     {
@@ -16754,7 +16819,7 @@
       "listedAt": "2026-08-19",
       "lastModifiedAt": "2026-08-21",
       "firstSeenAt": "2026-08-21",
-      "daysOnMarket": 118,
+      "daysOnMarket": 119,
       "dataSource": "asari"
     },
     {
@@ -16766,7 +16831,7 @@
       "listedAt": "2026-08-20",
       "lastModifiedAt": "2026-08-20",
       "firstSeenAt": "2026-08-20",
-      "daysOnMarket": 117,
+      "daysOnMarket": 118,
       "dataSource": "asari"
     },
     {
@@ -16778,7 +16843,7 @@
       "listedAt": "2026-08-25",
       "lastModifiedAt": "2026-11-26",
       "firstSeenAt": "2026-08-26",
-      "daysOnMarket": 112,
+      "daysOnMarket": 113,
       "dataSource": "asari"
     },
     {
@@ -16790,7 +16855,7 @@
       "listedAt": "2026-08-25",
       "lastModifiedAt": "2026-12-07",
       "firstSeenAt": "2026-08-27",
-      "daysOnMarket": 112,
+      "daysOnMarket": 113,
       "dataSource": "asari"
     },
     {
@@ -16802,7 +16867,7 @@
       "listedAt": "2026-08-27",
       "lastModifiedAt": "2026-09-24",
       "firstSeenAt": "2026-08-31",
-      "daysOnMarket": 110,
+      "daysOnMarket": 111,
       "dataSource": "asari"
     },
     {
@@ -16814,7 +16879,7 @@
       "listedAt": "2026-08-28",
       "lastModifiedAt": "2026-11-10",
       "firstSeenAt": "2026-08-28",
-      "daysOnMarket": 109,
+      "daysOnMarket": 110,
       "dataSource": "asari"
     },
     {
@@ -16826,7 +16891,7 @@
       "listedAt": "2026-09-01",
       "lastModifiedAt": "2026-11-04",
       "firstSeenAt": "2026-09-01",
-      "daysOnMarket": 105,
+      "daysOnMarket": 106,
       "dataSource": "asari"
     },
     {
@@ -16838,7 +16903,7 @@
       "listedAt": "2026-09-04",
       "lastModifiedAt": "2026-12-10",
       "firstSeenAt": "2026-09-15",
-      "daysOnMarket": 102,
+      "daysOnMarket": 103,
       "dataSource": "asari"
     },
     {
@@ -16850,7 +16915,7 @@
       "listedAt": "2026-09-07",
       "lastModifiedAt": "2026-09-16",
       "firstSeenAt": "2026-09-15",
-      "daysOnMarket": 99,
+      "daysOnMarket": 100,
       "dataSource": "asari"
     },
     {
@@ -16862,7 +16927,7 @@
       "listedAt": "2026-09-16",
       "lastModifiedAt": "2026-09-25",
       "firstSeenAt": "2026-09-17",
-      "daysOnMarket": 90,
+      "daysOnMarket": 91,
       "dataSource": "asari"
     },
     {
@@ -16874,7 +16939,7 @@
       "listedAt": "2026-09-17",
       "lastModifiedAt": "2026-09-17",
       "firstSeenAt": "2026-09-17",
-      "daysOnMarket": 89,
+      "daysOnMarket": 90,
       "dataSource": "asari"
     },
     {
@@ -16886,7 +16951,7 @@
       "listedAt": "2026-09-17",
       "lastModifiedAt": "2026-12-01",
       "firstSeenAt": "2026-10-12",
-      "daysOnMarket": 89,
+      "daysOnMarket": 90,
       "dataSource": "asari"
     },
     {
@@ -16898,7 +16963,7 @@
       "listedAt": "2026-09-17",
       "lastModifiedAt": "2026-10-12",
       "firstSeenAt": "2026-10-12",
-      "daysOnMarket": 89,
+      "daysOnMarket": 90,
       "dataSource": "asari"
     },
     {
@@ -16910,7 +16975,7 @@
       "listedAt": "2026-09-18",
       "lastModifiedAt": "2026-09-18",
       "firstSeenAt": "2026-09-18",
-      "daysOnMarket": 88,
+      "daysOnMarket": 89,
       "dataSource": "asari"
     },
     {
@@ -16922,7 +16987,7 @@
       "listedAt": "2026-09-22",
       "lastModifiedAt": "2026-09-24",
       "firstSeenAt": "2026-09-24",
-      "daysOnMarket": 84,
+      "daysOnMarket": 85,
       "dataSource": "asari"
     },
     {
@@ -16934,7 +16999,7 @@
       "listedAt": "2026-09-23",
       "lastModifiedAt": "2026-11-30",
       "firstSeenAt": "2026-09-23",
-      "daysOnMarket": 83,
+      "daysOnMarket": 84,
       "dataSource": "asari"
     }
   ],
@@ -16956,13 +17021,13 @@
         "label": "31–90 dni",
         "min": 31,
         "max": 90,
-        "count": 15
+        "count": 14
       },
       {
         "label": "91–180 dni",
         "min": 91,
         "max": 180,
-        "count": 15
+        "count": 16
       },
       {
         "label": ">180 dni (zalegają)",
@@ -16971,8 +17036,8 @@
         "count": 28
       }
     ],
-    "avgDaysOnMarket": 229,
-    "medianDaysOnMarket": 133,
+    "avgDaysOnMarket": 230,
+    "medianDaysOnMarket": 134,
     "avgDaysToRemoval": 130,
     "totalRemoved": 105
   },
