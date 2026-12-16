@@ -1,9 +1,29 @@
 {
   "source": "otodom",
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T01:00:32.055Z",
-  "offerCount": 142,
+  "generatedAt": "2026-12-16T15:54:37.527Z",
+  "offerCount": 144,
   "offers": [
+    {
+      "source": "otodom",
+      "externalId": "68740491",
+      "title": "Kawalerka w centrum Wągrowca | Gnieźnieńska",
+      "estate": "FLAT",
+      "transaction": "SELL",
+      "pricePln": 140000,
+      "pricePerM2": 4334,
+      "areaM2": 32.3,
+      "rooms": 1,
+      "floor": 0,
+      "city": "",
+      "street": "Gnieźnieńska",
+      "province": "",
+      "isPrivate": false,
+      "agencyName": "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
+      "dateCreated": "2026-12-16T08:35:04Z",
+      "pushedUpAt": null,
+      "href": "https://www.otodom.pl/pl/ad/kawalerka-w-centrum-wagrowca-gnieznienska-ID4EqxB"
+    },
     {
       "source": "otodom",
       "externalId": "68698292",
@@ -706,27 +726,7 @@
     },
     {
       "source": "otodom",
-      "externalId": "68365843",
-      "title": "3 wygodne pokoje, balkon, parking",
-      "estate": "FLAT",
-      "transaction": "SELL",
-      "pricePln": 419700,
-      "pricePerM2": 7500,
-      "areaM2": 55.96,
-      "rooms": 3,
-      "floor": 3,
-      "city": "",
-      "street": "Grunwaldzka",
-      "province": "",
-      "isPrivate": false,
-      "agencyName": "Phinance S.A.",
-      "dateCreated": "2026-08-31T11:37:18Z",
-      "pushedUpAt": null,
-      "href": "https://www.otodom.pl/pl/ad/3-wygodne-pokoje-balkon-parking-ID4CR4T"
-    },
-    {
-      "source": "otodom",
-      "externalId": "9000062409",
+      "externalId": "9000062410",
       "title": "Działka rolna z mediami blisko lasu",
       "estate": "TERRAIN",
       "transaction": "SELL",
@@ -742,7 +742,47 @@
       "agencyName": null,
       "dateCreated": "1999-02-29 00:00:01",
       "pushedUpAt": "2026-12-13T10:49:15+01:00",
-      "href": "https://www.otodom.plhpr//pl/ad/dzialka-2-pokoje-51-m2-nowe-ID9P5lmW"
+      "href": "https://www.otodom.plhpr//pl/ad/dzialka-4-pokoje-83-m2-przestronne-ID9P5lmV"
+    },
+    {
+      "source": "otodom",
+      "externalId": "68741473",
+      "title": "Stan deweloperski Osada dom blisko lasu",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 740000,
+      "pricePerM2": 7612,
+      "areaM2": 97.21,
+      "rooms": 4,
+      "floor": null,
+      "city": "",
+      "street": "Dębińska",
+      "province": "",
+      "isPrivate": false,
+      "agencyName": "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
+      "dateCreated": "2026-12-16T11:25:05Z",
+      "pushedUpAt": null,
+      "href": "https://www.otodom.pl/pl/ad/stan-deweloperski-osada-dom-blisko-lasu-ID4EqNr"
+    },
+    {
+      "source": "otodom",
+      "externalId": "68741329",
+      "title": "Dom w stanie deweloperskim Osada blisko las",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 760000,
+      "pricePerM2": 8971,
+      "areaM2": 84.72,
+      "rooms": 4,
+      "floor": null,
+      "city": "",
+      "street": "Dębińska",
+      "province": "",
+      "isPrivate": false,
+      "agencyName": "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
+      "dateCreated": "2026-12-16T10:55:05Z",
+      "pushedUpAt": null,
+      "href": "https://www.otodom.pl/pl/ad/dom-w-stanie-deweloperskim-osada-blisko-las-ID4EqL7"
     },
     {
       "source": "otodom",
@@ -1047,7 +1087,7 @@
     {
       "source": "otodom",
       "externalId": "68516360",
-      "title": "Segment w stanie deweloperskim Osada Wągrowiec",
+      "title": "Dom w stanie deweloperskim Osada blisko lasu",
       "estate": "HOUSE",
       "transaction": "SELL",
       "pricePln": 580000,
@@ -1062,12 +1102,12 @@
       "agencyName": "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
       "dateCreated": "2026-10-12T08:21:23Z",
       "pushedUpAt": null,
-      "href": "https://www.otodom.pl/pl/ad/segment-w-stanie-deweloperskim-osada-wagrowiec-ID4DueA"
+      "href": "https://www.otodom.pl/pl/ad/dom-w-stanie-deweloperskim-osada-blisko-lasu-ID4DueA"
     },
     {
       "source": "otodom",
       "externalId": "68516354",
-      "title": "Dom, 85,80 m², Wągrowiec",
+      "title": "Dom w stanie deweloperskim Osada blisko lasu",
       "estate": "HOUSE",
       "transaction": "SELL",
       "pricePln": 760000,
@@ -1082,7 +1122,7 @@
       "agencyName": "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
       "dateCreated": "2026-10-12T08:21:19Z",
       "pushedUpAt": null,
-      "href": "https://www.otodom.pl/pl/ad/dom-85-80-m-wagrowiec-ID4Dueu"
+      "href": "https://www.otodom.pl/pl/ad/dom-w-stanie-deweloperskim-osada-blisko-lasu-ID4Dueu"
     },
     {
       "source": "otodom",
@@ -2246,26 +2286,6 @@
     },
     {
       "source": "otodom",
-      "externalId": "68537234",
-      "title": "Działka budowlana 1520 m² przy Puszczy Noteckiej – Jaracz, ul. Sokola",
-      "estate": "TERRAIN",
-      "transaction": "SELL",
-      "pricePln": 250000,
-      "pricePerM2": 164,
-      "areaM2": 1520,
-      "rooms": null,
-      "floor": null,
-      "city": "",
-      "street": "",
-      "province": "",
-      "isPrivate": true,
-      "agencyName": null,
-      "dateCreated": "2026-10-17T07:59:03Z",
-      "pushedUpAt": "2026-12-04T10:02:05+01:00",
-      "href": "https://www.otodom.pl/pl/ad/dzialka-budowlana-1520-m-przy-puszczy-noteckiej-jaracz-ul-sokola-ID4DzFg"
-    },
-    {
-      "source": "otodom",
       "externalId": "68701605",
       "title": "Boguniewo-działka z warunkami zabudowy",
       "estate": "TERRAIN",
@@ -2843,6 +2863,26 @@
       "dateCreated": "2025-03-06T07:55:17Z",
       "pushedUpAt": null,
       "href": "https://www.otodom.pl/pl/ad/dzialka-2-754-m-miedzylesie-ID4wgUS"
+    },
+    {
+      "source": "otodom",
+      "externalId": "66087949",
+      "title": "Działka, 4 368 m², Pruśce",
+      "estate": "TERRAIN",
+      "transaction": "SELL",
+      "pricePln": 359000,
+      "pricePerM2": 82,
+      "areaM2": 4368,
+      "rooms": null,
+      "floor": null,
+      "city": "",
+      "street": "",
+      "province": "",
+      "isPrivate": false,
+      "agencyName": "SOHO Nieruchomości Katarzyna Wajnert",
+      "dateCreated": "2024-11-04T17:12:49Z",
+      "pushedUpAt": null,
+      "href": "https://www.otodom.pl/pl/ad/dzialka-4-368-m-prusce-ID4tiuF"
     }
   ]
 }

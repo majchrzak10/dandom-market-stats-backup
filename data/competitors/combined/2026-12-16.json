@@ -1,9 +1,36 @@
 {
   "source": "combined",
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T01:07:45.660Z",
-  "offerCount": 744,
+  "generatedAt": "2026-12-16T16:02:39.354Z",
+  "offerCount": 748,
   "offers": [
+    {
+      "source": "otodom",
+      "externalId": "68740491",
+      "title": "Kawalerka w centrum Wągrowca | Gnieźnieńska",
+      "estate": "FLAT",
+      "transaction": "SELL",
+      "pricePln": 140000,
+      "pricePerM2": 4334,
+      "areaM2": 32.3,
+      "rooms": 1,
+      "floor": 0,
+      "city": "",
+      "street": "Gnieźnieńska",
+      "province": "",
+      "isPrivate": false,
+      "agencyName": "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
+      "dateCreated": "2026-12-16T08:35:04Z",
+      "pushedUpAt": null,
+      "href": "https://www.otodom.pl/pl/ad/kawalerka-w-centrum-wagrowca-gnieznienska-ID4EqxB",
+      "sources": [
+        "otodom",
+        "olx"
+      ],
+      "olxId": "1119322264",
+      "lat": 52.799118,
+      "lon": 17.21375
+    },
     {
       "source": "otodom",
       "externalId": "68698292",
@@ -843,30 +870,7 @@
     },
     {
       "source": "otodom",
-      "externalId": "68365843",
-      "title": "3 wygodne pokoje, balkon, parking",
-      "estate": "FLAT",
-      "transaction": "SELL",
-      "pricePln": 419700,
-      "pricePerM2": 7500,
-      "areaM2": 55.96,
-      "rooms": 3,
-      "floor": 3,
-      "city": "",
-      "street": "Grunwaldzka",
-      "province": "",
-      "isPrivate": false,
-      "agencyName": "Phinance S.A.",
-      "dateCreated": "2026-08-31T11:37:18Z",
-      "pushedUpAt": null,
-      "href": "https://www.otodom.pl/pl/ad/3-wygodne-pokoje-balkon-parking-ID4CR4T",
-      "sources": [
-        "otodom"
-      ]
-    },
-    {
-      "source": "otodom",
-      "externalId": "9000062409",
+      "externalId": "9000062410",
       "title": "Działka rolna z mediami blisko lasu",
       "estate": "TERRAIN",
       "transaction": "SELL",
@@ -882,7 +886,53 @@
       "agencyName": null,
       "dateCreated": "1999-02-29 00:00:01",
       "pushedUpAt": "2026-12-13T10:49:15+01:00",
-      "href": "https://www.otodom.plhpr//pl/ad/dzialka-2-pokoje-51-m2-nowe-ID9P5lmW",
+      "href": "https://www.otodom.plhpr//pl/ad/dzialka-4-pokoje-83-m2-przestronne-ID9P5lmV",
+      "sources": [
+        "otodom"
+      ]
+    },
+    {
+      "source": "otodom",
+      "externalId": "68741473",
+      "title": "Stan deweloperski Osada dom blisko lasu",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 740000,
+      "pricePerM2": 7612,
+      "areaM2": 97.21,
+      "rooms": 4,
+      "floor": null,
+      "city": "",
+      "street": "Dębińska",
+      "province": "",
+      "isPrivate": false,
+      "agencyName": "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
+      "dateCreated": "2026-12-16T11:25:05Z",
+      "pushedUpAt": null,
+      "href": "https://www.otodom.pl/pl/ad/stan-deweloperski-osada-dom-blisko-lasu-ID4EqNr",
+      "sources": [
+        "otodom"
+      ]
+    },
+    {
+      "source": "otodom",
+      "externalId": "68741329",
+      "title": "Dom w stanie deweloperskim Osada blisko las",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 760000,
+      "pricePerM2": 8971,
+      "areaM2": 84.72,
+      "rooms": 4,
+      "floor": null,
+      "city": "",
+      "street": "Dębińska",
+      "province": "",
+      "isPrivate": false,
+      "agencyName": "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
+      "dateCreated": "2026-12-16T10:55:05Z",
+      "pushedUpAt": null,
+      "href": "https://www.otodom.pl/pl/ad/dom-w-stanie-deweloperskim-osada-blisko-las-ID4EqL7",
       "sources": [
         "otodom"
       ]
@@ -1259,7 +1309,7 @@
     {
       "source": "otodom",
       "externalId": "68516360",
-      "title": "Segment w stanie deweloperskim Osada Wągrowiec",
+      "title": "Dom w stanie deweloperskim Osada blisko lasu",
       "estate": "HOUSE",
       "transaction": "SELL",
       "pricePln": 580000,
@@ -1274,7 +1324,7 @@
       "agencyName": "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
       "dateCreated": "2026-10-12T08:21:23Z",
       "pushedUpAt": null,
-      "href": "https://www.otodom.pl/pl/ad/segment-w-stanie-deweloperskim-osada-wagrowiec-ID4DueA",
+      "href": "https://www.otodom.pl/pl/ad/dom-w-stanie-deweloperskim-osada-blisko-lasu-ID4DueA",
       "sources": [
         "otodom"
       ]
@@ -1282,7 +1332,7 @@
     {
       "source": "otodom",
       "externalId": "68516354",
-      "title": "Dom, 85,80 m², Wągrowiec",
+      "title": "Dom w stanie deweloperskim Osada blisko lasu",
       "estate": "HOUSE",
       "transaction": "SELL",
       "pricePln": 760000,
@@ -1297,7 +1347,7 @@
       "agencyName": "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
       "dateCreated": "2026-10-12T08:21:19Z",
       "pushedUpAt": null,
-      "href": "https://www.otodom.pl/pl/ad/dom-85-80-m-wagrowiec-ID4Dueu",
+      "href": "https://www.otodom.pl/pl/ad/dom-w-stanie-deweloperskim-osada-blisko-lasu-ID4Dueu",
       "sources": [
         "otodom"
       ]
@@ -2678,29 +2728,6 @@
     },
     {
       "source": "otodom",
-      "externalId": "68537234",
-      "title": "Działka budowlana 1520 m² przy Puszczy Noteckiej – Jaracz, ul. Sokola",
-      "estate": "TERRAIN",
-      "transaction": "SELL",
-      "pricePln": 250000,
-      "pricePerM2": 164,
-      "areaM2": 1520,
-      "rooms": null,
-      "floor": null,
-      "city": "",
-      "street": "",
-      "province": "",
-      "isPrivate": true,
-      "agencyName": null,
-      "dateCreated": "2026-10-17T07:59:03Z",
-      "pushedUpAt": "2026-12-04T10:02:05+01:00",
-      "href": "https://www.otodom.pl/pl/ad/dzialka-budowlana-1520-m-przy-puszczy-noteckiej-jaracz-ul-sokola-ID4DzFg",
-      "sources": [
-        "otodom"
-      ]
-    },
-    {
-      "source": "otodom",
       "externalId": "68701605",
       "title": "Boguniewo-działka z warunkami zabudowy",
       "estate": "TERRAIN",
@@ -2857,8 +2884,12 @@
       "pushedUpAt": "2026-11-07T17:12:13+01:00",
       "href": "https://www.otodom.pl/pl/ad/swietne-dzialki-budowlane-pod-lasem-w-zacisznym-miejscu-ID4Dxxc",
       "sources": [
-        "otodom"
-      ]
+        "otodom",
+        "olx"
+      ],
+      "olxId": "1104970531",
+      "lat": 52.767418,
+      "lon": 16.998966
     },
     {
       "source": "otodom",
@@ -3367,6 +3398,29 @@
       ]
     },
     {
+      "source": "otodom",
+      "externalId": "66087949",
+      "title": "Działka, 4 368 m², Pruśce",
+      "estate": "TERRAIN",
+      "transaction": "SELL",
+      "pricePln": 359000,
+      "pricePerM2": 82,
+      "areaM2": 4368,
+      "rooms": null,
+      "floor": null,
+      "city": "",
+      "street": "",
+      "province": "",
+      "isPrivate": false,
+      "agencyName": "SOHO Nieruchomości Katarzyna Wajnert",
+      "dateCreated": "2024-11-04T17:12:49Z",
+      "pushedUpAt": null,
+      "href": "https://www.otodom.pl/pl/ad/dzialka-4-368-m-prusce-ID4tiuF",
+      "sources": [
+        "otodom"
+      ]
+    },
+    {
       "source": "olx",
       "externalId": "1088888440",
       "title": "Mieszkanie w centrum Wągrowca",
@@ -3420,32 +3474,6 @@
     },
     {
       "source": "olx",
-      "externalId": "1089208646",
-      "title": "NOWA CENA!Mieszkanie 3 pokojowe z dużym tarasem i piwnicą",
-      "estate": "FLAT",
-      "transaction": "SELL",
-      "pricePln": 330000,
-      "pricePerM2": 5156,
-      "areaM2": 64,
-      "rooms": 3,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "",
-      "province": "Wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": "2026-08-03T21:59:53+02:00",
-      "pushedUpAt": "2026-11-23T13:21:58+01:00",
-      "href": "https://www.olx.pl/d/oferta/nowa-cena-mieszkanie-3-pokojowe-z-duzym-tarasem-i-piwnica-CID3-ID1bIcWo.html",
-      "lat": 52.80789,
-      "lon": 17.1971,
-      "externalUrl": null,
-      "sources": [
-        "olx"
-      ]
-    },
-    {
-      "source": "olx",
       "externalId": "1097064859",
       "title": "Mieszkanie 1 piętro Wągrowiec. W cenie garaż",
       "estate": "FLAT",
@@ -3471,6 +3499,32 @@
         "nieruchomosci-online"
       ],
       "nieruchomosciOnlineId": "26924407"
+    },
+    {
+      "source": "olx",
+      "externalId": "1089208646",
+      "title": "NOWA CENA!Mieszkanie 3 pokojowe z dużym tarasem i piwnicą",
+      "estate": "FLAT",
+      "transaction": "SELL",
+      "pricePln": 330000,
+      "pricePerM2": 5156,
+      "areaM2": 64,
+      "rooms": 3,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "",
+      "province": "Wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": "2026-08-03T21:59:53+02:00",
+      "pushedUpAt": "2026-11-23T13:21:58+01:00",
+      "href": "https://www.olx.pl/d/oferta/nowa-cena-mieszkanie-3-pokojowe-z-duzym-tarasem-i-piwnica-CID3-ID1bIcWo.html",
+      "lat": 52.80789,
+      "lon": 17.1971,
+      "externalUrl": null,
+      "sources": [
+        "olx"
+      ]
     },
     {
       "source": "olx",
@@ -3658,32 +3712,6 @@
     },
     {
       "source": "olx",
-      "externalId": "1038658449",
-      "title": "budynek dzialka bar sklep warsztat dom",
-      "estate": "HOUSE",
-      "transaction": "SELL",
-      "pricePln": 239000,
-      "pricePerM2": 854,
-      "areaM2": 280,
-      "rooms": null,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "",
-      "province": "Wielkopolskie",
-      "isPrivate": true,
-      "agencyName": null,
-      "dateCreated": "2025-11-16T13:25:06+01:00",
-      "pushedUpAt": "2026-11-21T08:37:51+01:00",
-      "href": "https://www.olx.pl/d/oferta/budynek-dzialka-bar-sklep-warsztat-dom-CID3-ID18i6wD.html",
-      "lat": 52.80789,
-      "lon": 17.1971,
-      "externalUrl": null,
-      "sources": [
-        "olx"
-      ]
-    },
-    {
-      "source": "olx",
       "externalId": "1113732720",
       "title": "Sprzedam dom w Siennie",
       "estate": "HOUSE",
@@ -3703,6 +3731,32 @@
       "href": "https://www.olx.pl/d/oferta/sprzedam-dom-w-siennie-CID3-ID1dn6KY.html",
       "lat": 52.809517,
       "lon": 17.203833,
+      "externalUrl": null,
+      "sources": [
+        "olx"
+      ]
+    },
+    {
+      "source": "olx",
+      "externalId": "1038658449",
+      "title": "budynek dzialka bar sklep warsztat dom",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 239000,
+      "pricePerM2": 854,
+      "areaM2": 280,
+      "rooms": null,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "",
+      "province": "Wielkopolskie",
+      "isPrivate": true,
+      "agencyName": null,
+      "dateCreated": "2025-11-16T13:25:06+01:00",
+      "pushedUpAt": "2026-11-21T08:37:51+01:00",
+      "href": "https://www.olx.pl/d/oferta/budynek-dzialka-bar-sklep-warsztat-dom-CID3-ID18i6wD.html",
+      "lat": 52.80789,
+      "lon": 17.1971,
       "externalUrl": null,
       "sources": [
         "olx"
@@ -3788,32 +3842,6 @@
     },
     {
       "source": "olx",
-      "externalId": "791330046",
-      "title": "działka wagrowiec tarnowo pałuckie dobra lokalizacja droga utwardzona",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 149999,
-      "pricePerM2": 143,
-      "areaM2": 1046,
-      "rooms": null,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "",
-      "province": "Wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": "2022-10-25T14:48:27+02:00",
-      "pushedUpAt": "2026-12-10T09:35:05+01:00",
-      "href": "https://www.olx.pl/d/oferta/dzialka-wagrowiec-tarnowo-paluckie-dobra-lokalizacja-droga-utwardzona-CID3-IDRyl5Q.html",
-      "lat": 52.80789,
-      "lon": 17.1971,
-      "externalUrl": null,
-      "sources": [
-        "olx"
-      ]
-    },
-    {
-      "source": "olx",
       "externalId": "1094974609",
       "title": "Działka budowlana  ul Wiśniowa",
       "estate": "PLOT",
@@ -3840,25 +3868,25 @@
     },
     {
       "source": "olx",
-      "externalId": "1071367801",
-      "title": "Działała budowlana w Wągrowcu ul. Przemysłowa",
+      "externalId": "791330046",
+      "title": "działka wagrowiec tarnowo pałuckie dobra lokalizacja droga utwardzona",
       "estate": "PLOT",
       "transaction": "SELL",
-      "pricePln": 398700,
-      "pricePerM2": 450,
-      "areaM2": 886,
+      "pricePln": 149999,
+      "pricePerM2": 143,
+      "areaM2": 1046,
       "rooms": null,
       "floor": null,
       "city": "Wągrowiec",
       "street": "",
       "province": "Wielkopolskie",
-      "isPrivate": true,
+      "isPrivate": false,
       "agencyName": null,
-      "dateCreated": "2026-05-05T21:08:20+02:00",
-      "pushedUpAt": "2026-11-16T13:18:54+01:00",
-      "href": "https://www.olx.pl/d/oferta/dzialala-budowlana-w-wagrowcu-ul-przemyslowa-CID3-ID1awlHP.html",
-      "lat": 52.8095,
-      "lon": 17.209084,
+      "dateCreated": "2022-10-25T14:48:27+02:00",
+      "pushedUpAt": "2026-12-10T09:35:05+01:00",
+      "href": "https://www.olx.pl/d/oferta/dzialka-wagrowiec-tarnowo-paluckie-dobra-lokalizacja-droga-utwardzona-CID3-IDRyl5Q.html",
+      "lat": 52.80789,
+      "lon": 17.1971,
       "externalUrl": null,
       "sources": [
         "olx"
@@ -3996,32 +4024,6 @@
     },
     {
       "source": "olx",
-      "externalId": "1114261897",
-      "title": "Mieszkanie dwupokojowe 51m2, Osiedle Przemysława",
-      "estate": "FLAT",
-      "transaction": "SELL",
-      "pricePln": 290000,
-      "pricePerM2": 5686,
-      "areaM2": 51,
-      "rooms": 2,
-      "floor": null,
-      "city": "Rogoźno",
-      "street": "",
-      "province": "Wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": "2026-11-23T13:19:49+01:00",
-      "pushedUpAt": "2026-11-23T13:23:29+01:00",
-      "href": "https://www.olx.pl/d/oferta/mieszkanie-dwupokojowe-51m2-osiedle-przemyslawa-CID3-ID1dpkq5.html",
-      "lat": 52.75185,
-      "lon": 16.99472,
-      "externalUrl": null,
-      "sources": [
-        "olx"
-      ]
-    },
-    {
-      "source": "olx",
       "externalId": "1113845136",
       "title": "Przytulne 2-pokojowe mieszkanie 49,7 m² z balkonem – świetna lokalizacja! 2 piwnice, Prywatnie",
       "estate": "FLAT",
@@ -4039,6 +4041,32 @@
       "dateCreated": "2026-11-21T13:25:07+01:00",
       "pushedUpAt": "2026-11-21T21:16:43+01:00",
       "href": "https://www.olx.pl/d/oferta/przytulne-2-pokojowe-mieszkanie-49-7-m-z-balkonem-swietna-lokalizacja-2-piwnice-prywatnie-CID3-ID1dnA08.html",
+      "lat": 52.75185,
+      "lon": 16.99472,
+      "externalUrl": null,
+      "sources": [
+        "olx"
+      ]
+    },
+    {
+      "source": "olx",
+      "externalId": "1114261897",
+      "title": "Mieszkanie dwupokojowe 51m2, Osiedle Przemysława",
+      "estate": "FLAT",
+      "transaction": "SELL",
+      "pricePln": 290000,
+      "pricePerM2": 5686,
+      "areaM2": 51,
+      "rooms": 2,
+      "floor": null,
+      "city": "Rogoźno",
+      "street": "",
+      "province": "Wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": "2026-11-23T13:19:49+01:00",
+      "pushedUpAt": "2026-11-23T13:23:29+01:00",
+      "href": "https://www.olx.pl/d/oferta/mieszkanie-dwupokojowe-51m2-osiedle-przemyslawa-CID3-ID1dpkq5.html",
       "lat": 52.75185,
       "lon": 16.99472,
       "externalUrl": null,
@@ -4178,6 +4206,32 @@
     },
     {
       "source": "olx",
+      "externalId": "1097203320",
+      "title": "Dom w zabudowie bliźniaczej w Międzylesiu",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 490000,
+      "pricePerM2": 8167,
+      "areaM2": 60,
+      "rooms": null,
+      "floor": null,
+      "city": "Rogoźno",
+      "street": "",
+      "province": "Wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": "2026-09-09T16:27:12+02:00",
+      "pushedUpAt": "2026-12-16T12:46:37+01:00",
+      "href": "https://www.olx.pl/d/oferta/dom-w-zabudowie-blizniaczej-w-miedzylesiu-CID3-ID1cfKHK.html",
+      "lat": 52.75185,
+      "lon": 16.99472,
+      "externalUrl": null,
+      "sources": [
+        "olx"
+      ]
+    },
+    {
+      "source": "olx",
       "externalId": "1116681763",
       "title": "DOM NA SPRZEDAŻ – Rogoźno – 110 m² – Działka 462 m²",
       "estate": "HOUSE",
@@ -4252,28 +4306,6 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "26905007",
-      "title": "Sprzedam Mieszkanie Wągrowiec - 38 m²",
-      "estate": "FLAT",
-      "transaction": "SELL",
-      "pricePln": 220000,
-      "pricePerM2": 5789,
-      "areaM2": 38,
-      "rooms": 2,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "Średnia",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie-w-bloku-mieszkalnym,nad-jeziorem/26905007.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
       "externalId": "27025799",
       "title": "Sprzedam Mieszkanie Wągrowiec - 28,87 m²",
       "estate": "FLAT",
@@ -4290,6 +4322,119 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-aneksem-kuchennym/27025799.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "27198087",
+      "title": "Sprzedam Mieszkanie Wągrowiec - 32,30 m²",
+      "estate": "FLAT",
+      "transaction": "SELL",
+      "pricePln": 140000,
+      "pricePerM2": 4334,
+      "areaM2": 32.3,
+      "rooms": 1,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "Gnieźnieńska",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-oddzielna-kuchnia/27198087.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "27148063",
+      "title": "Sprzedam Mieszkanie Wągrowiec - 101,62 m²",
+      "estate": "FLAT",
+      "transaction": "SELL",
+      "pricePln": 699000,
+      "pricePerM2": 6879,
+      "areaM2": 101.62,
+      "rooms": 5,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "Dębińska",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m5,z-kuchnia-z-oknem/27148063.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26437467",
+      "title": "Sprzedam Mieszkanie Wągrowiec - 55 m²",
+      "estate": "FLAT",
+      "transaction": "SELL",
+      "pricePln": 325000,
+      "pricePerM2": 5909,
+      "areaM2": 55,
+      "rooms": 2,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "Bobrownicka",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m2,z-oddzielna-kuchnia/26437467.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26932003",
+      "title": "Sprzedam Mieszkanie Wągrowiec - 45,03 m²",
+      "estate": "FLAT",
+      "transaction": "SELL",
+      "pricePln": 346731,
+      "pricePerM2": 7700,
+      "areaM2": 45.03,
+      "rooms": 2,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "Grunwaldzka",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m2,z-aneksem-kuchennym/26932003.html",
+      "sources": [
+        "nieruchomosci-online"
+      ],
+      "noAliases": [
+        "26931985"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "25405858",
+      "title": "Sprzedam Mieszkanie Wągrowiec - 60,89 m²",
+      "estate": "FLAT",
+      "transaction": "SELL",
+      "pricePln": 456675,
+      "pricePerM2": 7500,
+      "areaM2": 60.89,
+      "rooms": 3,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "Średnia",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-aneksem-kuchennym/25405858.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -4344,6 +4489,28 @@
     },
     {
       "source": "nieruchomosci-online",
+      "externalId": "25636701",
+      "title": "Sprzedam Mieszkanie Wągrowiec - 83,50 m²",
+      "estate": "FLAT",
+      "transaction": "SELL",
+      "pricePln": 360000,
+      "pricePerM2": 4311,
+      "areaM2": 83.5,
+      "rooms": 3,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "Rogozińska",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,na-sprzedaz/25636701.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
       "externalId": "26781094",
       "title": "Sprzedam Mieszkanie Wągrowiec - 44,70 m²",
       "estate": "FLAT",
@@ -4360,6 +4527,72 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie-w-bloku-mieszkalnym,wysoki-standard/26781094.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26931994",
+      "title": "Sprzedam Mieszkanie Wągrowiec - 40,06 m²",
+      "estate": "FLAT",
+      "transaction": "SELL",
+      "pricePln": 308462,
+      "pricePerM2": 7700,
+      "areaM2": 40.06,
+      "rooms": 2,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "Grunwaldzka",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-aneksem-kuchennym/26931994.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26868192",
+      "title": "Sprzedam Mieszkanie Wągrowiec - 65,80 m²",
+      "estate": "FLAT",
+      "transaction": "SELL",
+      "pricePln": 275000,
+      "pricePerM2": 4179,
+      "areaM2": 65.8,
+      "rooms": 3,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,na-sprzedaz/26868192.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26931997",
+      "title": "Sprzedam Mieszkanie Wągrowiec - 45,40 m²",
+      "estate": "FLAT",
+      "transaction": "SELL",
+      "pricePln": 340500,
+      "pricePerM2": 7500,
+      "areaM2": 45.4,
+      "rooms": 2,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "Grunwaldzka",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-aneksem-kuchennym/26931997.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -4519,6 +4752,31 @@
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-aneksem-kuchennym/27120843.html",
       "sources": [
         "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26932002",
+      "title": "Sprzedam Mieszkanie Wągrowiec - 38,02 m²",
+      "estate": "FLAT",
+      "transaction": "SELL",
+      "pricePln": 296556,
+      "pricePerM2": 7800,
+      "areaM2": 38.02,
+      "rooms": 2,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "Grunwaldzka",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie-w-bloku-mieszkalnym,deweloperski/26932002.html",
+      "sources": [
+        "nieruchomosci-online"
+      ],
+      "noAliases": [
+        "26931987"
       ]
     },
     {
@@ -4868,28 +5126,6 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "27148063",
-      "title": "Sprzedam Mieszkanie Wągrowiec - 101,62 m²",
-      "estate": "FLAT",
-      "transaction": "SELL",
-      "pricePln": 699000,
-      "pricePerM2": 6879,
-      "areaM2": 101.62,
-      "rooms": 5,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "Dębińska",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m5,z-kuchnia-z-oknem/27148063.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
       "externalId": "27120812",
       "title": "Sprzedam Mieszkanie Wągrowiec - 59,86 m²",
       "estate": "FLAT",
@@ -4938,53 +5174,6 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "26931994",
-      "title": "Sprzedam Mieszkanie Wągrowiec - 40,06 m²",
-      "estate": "FLAT",
-      "transaction": "SELL",
-      "pricePln": 308462,
-      "pricePerM2": 7700,
-      "areaM2": 40.06,
-      "rooms": 2,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "Grunwaldzka",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-aneksem-kuchennym/26931994.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "26932002",
-      "title": "Sprzedam Mieszkanie Wągrowiec - 38,02 m²",
-      "estate": "FLAT",
-      "transaction": "SELL",
-      "pricePln": 296556,
-      "pricePerM2": 7800,
-      "areaM2": 38.02,
-      "rooms": 2,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "Grunwaldzka",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie-w-bloku-mieszkalnym,deweloperski/26932002.html",
-      "sources": [
-        "nieruchomosci-online"
-      ],
-      "noAliases": [
-        "26931987"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
       "externalId": "26931995",
       "title": "Sprzedam Mieszkanie Wągrowiec - 25,09 m²",
       "estate": "FLAT",
@@ -5010,53 +5199,6 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "26437467",
-      "title": "Sprzedam Mieszkanie Wągrowiec - 55 m²",
-      "estate": "FLAT",
-      "transaction": "SELL",
-      "pricePln": 325000,
-      "pricePerM2": 5909,
-      "areaM2": 55,
-      "rooms": 2,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "Bobrownicka",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m2,z-oddzielna-kuchnia/26437467.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "26932003",
-      "title": "Sprzedam Mieszkanie Wągrowiec - 45,03 m²",
-      "estate": "FLAT",
-      "transaction": "SELL",
-      "pricePln": 346731,
-      "pricePerM2": 7700,
-      "areaM2": 45.03,
-      "rooms": 2,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "Grunwaldzka",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m2,z-aneksem-kuchennym/26932003.html",
-      "sources": [
-        "nieruchomosci-online"
-      ],
-      "noAliases": [
-        "26931985"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
       "externalId": "26931990",
       "title": "Sprzedam Mieszkanie Wągrowiec - 55,96 m²",
       "estate": "FLAT",
@@ -5073,28 +5215,6 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,m3,z-aneksem-kuchennym/26931990.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "25405858",
-      "title": "Sprzedam Mieszkanie Wągrowiec - 60,89 m²",
-      "estate": "FLAT",
-      "transaction": "SELL",
-      "pricePln": 456675,
-      "pricePerM2": 7500,
-      "areaM2": 60.89,
-      "rooms": 3,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "Średnia",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-aneksem-kuchennym/25405858.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -5123,66 +5243,22 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "26931997",
-      "title": "Sprzedam Mieszkanie Wągrowiec - 45,40 m²",
+      "externalId": "26905007",
+      "title": "Sprzedam Mieszkanie Wągrowiec - 38 m²",
       "estate": "FLAT",
       "transaction": "SELL",
-      "pricePln": 340500,
-      "pricePerM2": 7500,
-      "areaM2": 45.4,
+      "pricePln": 220000,
+      "pricePerM2": 5789,
+      "areaM2": 38,
       "rooms": 2,
       "floor": null,
       "city": "Wągrowiec",
-      "street": "Grunwaldzka",
+      "street": "Średnia",
       "province": "wielkopolskie",
       "isPrivate": false,
       "agencyName": null,
       "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,z-aneksem-kuchennym/26931997.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "25636701",
-      "title": "Sprzedam Mieszkanie Wągrowiec - 83,50 m²",
-      "estate": "FLAT",
-      "transaction": "SELL",
-      "pricePln": 360000,
-      "pricePerM2": 4311,
-      "areaM2": 83.5,
-      "rooms": 3,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "Rogozińska",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,na-sprzedaz/25636701.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "26868192",
-      "title": "Sprzedam Mieszkanie Wągrowiec - 65,80 m²",
-      "estate": "FLAT",
-      "transaction": "SELL",
-      "pricePln": 275000,
-      "pricePerM2": 4179,
-      "areaM2": 65.8,
-      "rooms": 3,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,na-sprzedaz/26868192.html",
+      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie-w-bloku-mieszkalnym,nad-jeziorem/26905007.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -6995,28 +7071,6 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "24285204",
-      "title": "Sprzedam Mieszkanie Wągrowiec - 37 m²",
-      "estate": "FLAT",
-      "transaction": "SELL",
-      "pricePln": 221900,
-      "pricePerM2": 6046,
-      "areaM2": 36.7,
-      "rooms": 2,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/mieszkanie,na-sprzedaz/24285204.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
       "externalId": "27035509",
       "title": "Sprzedam Dom Wągrowiec - 105,07 m²",
       "estate": "HOUSE",
@@ -7105,6 +7159,72 @@
     },
     {
       "source": "nieruchomosci-online",
+      "externalId": "27198445",
+      "title": "Sprzedam Dom Wągrowiec - 107,33 m²",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 760000,
+      "pricePerM2": 7081,
+      "areaM2": 107.33,
+      "rooms": 4,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "Dębińska",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/dom-wolnostojacy,z-parkingiem/27198445.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "27198477",
+      "title": "Sprzedam Dom Wągrowiec - 99,52 m²",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 740000,
+      "pricePerM2": 7436,
+      "areaM2": 99.52,
+      "rooms": 4,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "Dębińska",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/dom-wolnostojacy,z-balkonem/27198477.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26975177",
+      "title": "Sprzedam Dom Wągrowiec - 198 m²",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 815000,
+      "pricePerM2": 4116,
+      "areaM2": 198,
+      "rooms": 5,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/26975177.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
       "externalId": "26698151",
       "title": "Sprzedam Dom Wągrowiec - 166 m²",
       "estate": "HOUSE",
@@ -7121,6 +7241,28 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/umeblowany,dom-wolnostojacy/26698151.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "27183560",
+      "title": "Sprzedam Dom Wągrowiec - 115,40 m²",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 680000,
+      "pricePerM2": 5893,
+      "areaM2": 115.4,
+      "rooms": 4,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/27183560.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -7218,6 +7360,28 @@
     },
     {
       "source": "nieruchomosci-online",
+      "externalId": "25733804",
+      "title": "Sprzedam Dom Wągrowiec - 600 m²",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 1100000,
+      "pricePerM2": 1833,
+      "areaM2": 600,
+      "rooms": 20,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "Kolejowa",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/25733804.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
       "externalId": "26831636",
       "title": "Sprzedam Dom Wągrowiec - 109,46 m²",
       "estate": "HOUSE",
@@ -7234,6 +7398,28 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/26831636.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26969144",
+      "title": "Sprzedam Dom Wągrowiec - 80 m²",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 490000,
+      "pricePerM2": 6125,
+      "areaM2": 80,
+      "rooms": 2,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "Skrajna",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/26969144.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -7262,6 +7448,50 @@
     },
     {
       "source": "nieruchomosci-online",
+      "externalId": "26656666",
+      "title": "Sprzedam Dom Wągrowiec - 171,84 m²",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 675000,
+      "pricePerM2": 3928,
+      "areaM2": 171.84,
+      "rooms": 5,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "Sosnowa",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/26656666.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26932415",
+      "title": "Sprzedam Dom Wągrowiec - 103 m²",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 600000,
+      "pricePerM2": 5825,
+      "areaM2": 103,
+      "rooms": 5,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "Żeromskiego",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/26932415.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
       "externalId": "26995451",
       "title": "Sprzedam Dom Wągrowiec - 197,60 m²",
       "estate": "HOUSE",
@@ -7278,28 +7508,6 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/umeblowany,dom-wolnostojacy/26995451.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "27183560",
-      "title": "Sprzedam Dom Wągrowiec - 115,40 m²",
-      "estate": "HOUSE",
-      "transaction": "SELL",
-      "pricePln": 680000,
-      "pricePerM2": 5893,
-      "areaM2": 115.4,
-      "rooms": 4,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/27183560.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -7349,50 +7557,6 @@
       ],
       "noAliases": [
         "26887897"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "26969144",
-      "title": "Sprzedam Dom Wągrowiec - 80 m²",
-      "estate": "HOUSE",
-      "transaction": "SELL",
-      "pricePln": 490000,
-      "pricePerM2": 6125,
-      "areaM2": 80,
-      "rooms": 2,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "Skrajna",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/26969144.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "26932415",
-      "title": "Sprzedam Dom Wągrowiec - 103 m²",
-      "estate": "HOUSE",
-      "transaction": "SELL",
-      "pricePln": 600000,
-      "pricePerM2": 5825,
-      "areaM2": 103,
-      "rooms": 5,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "Żeromskiego",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/26932415.html",
-      "sources": [
-        "nieruchomosci-online"
       ]
     },
     {
@@ -7576,28 +7740,6 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "26975177",
-      "title": "Sprzedam Dom Wągrowiec - 198 m²",
-      "estate": "HOUSE",
-      "transaction": "SELL",
-      "pricePln": 815000,
-      "pricePerM2": 4116,
-      "areaM2": 198,
-      "rooms": 5,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/26975177.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
       "externalId": "27152961",
       "title": "Sprzedam Dom Wągrowiec - 144 m²",
       "estate": "HOUSE",
@@ -7614,28 +7756,6 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/27152961.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "25733804",
-      "title": "Sprzedam Dom Wągrowiec - 600 m²",
-      "estate": "HOUSE",
-      "transaction": "SELL",
-      "pricePln": 1100000,
-      "pricePerM2": 1833,
-      "areaM2": 600,
-      "rooms": 20,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "Kolejowa",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/25733804.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -7752,22 +7872,22 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "26656666",
-      "title": "Sprzedam Dom Wągrowiec - 171,84 m²",
+      "externalId": "26679963",
+      "title": "Sprzedam Dom Ochodza - 153 m²",
       "estate": "HOUSE",
       "transaction": "SELL",
-      "pricePln": 675000,
-      "pricePerM2": 3928,
-      "areaM2": 171.84,
-      "rooms": 5,
+      "pricePln": 260000,
+      "pricePerM2": 1699,
+      "areaM2": 153,
+      "rooms": 4,
       "floor": null,
-      "city": "Wągrowiec",
-      "street": "Sosnowa",
+      "city": "Ochodza",
+      "street": "Topolowa",
       "province": "wielkopolskie",
       "isPrivate": false,
       "agencyName": null,
       "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/dom,na-sprzedaz/26656666.html",
+      "href": "https://ochodza.nieruchomosci-online.pl/dom-wolnostojacy,surowy-otwarty/26679963.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -7796,22 +7916,66 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "26679963",
-      "title": "Sprzedam Dom Ochodza - 153 m²",
+      "externalId": "26997958",
+      "title": "Sprzedam Dom Wiatrowiec - 366,60 m²",
       "estate": "HOUSE",
       "transaction": "SELL",
-      "pricePln": 260000,
-      "pricePerM2": 1699,
-      "areaM2": 153,
-      "rooms": 4,
+      "pricePln": 1250000,
+      "pricePerM2": 3410,
+      "areaM2": 366.6,
+      "rooms": 6,
       "floor": null,
-      "city": "Ochodza",
-      "street": "Topolowa",
+      "city": "Wiatrowiec",
+      "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
       "agencyName": null,
       "dateCreated": null,
-      "href": "https://ochodza.nieruchomosci-online.pl/dom-wolnostojacy,surowy-otwarty/26679963.html",
+      "href": "https://wiatrowiec.nieruchomosci-online.pl/umeblowany,dom-wolnostojacy/26997958.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "25269006",
+      "title": "Sprzedam Dom Przysieczyn - 106 m²",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 850000,
+      "pricePerM2": 8019,
+      "areaM2": 106,
+      "rooms": 4,
+      "floor": null,
+      "city": "Przysieczyn",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://przysieczyn.nieruchomosci-online.pl/dom,na-sprzedaz/25269006.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "27114510",
+      "title": "Sprzedam Dom Kaliska - 104,65 m²",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 650000,
+      "pricePerM2": 6211,
+      "areaM2": 104.65,
+      "rooms": 3,
+      "floor": null,
+      "city": "Kaliska",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://kaliska.nieruchomosci-online.pl/dom,na-sprzedaz/27114510.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -7840,6 +8004,50 @@
     },
     {
       "source": "nieruchomosci-online",
+      "externalId": "26927339",
+      "title": "Sprzedam Dom Ochodza - 175,78 m²",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 950000,
+      "pricePerM2": 5404,
+      "areaM2": 175.78,
+      "rooms": 4,
+      "floor": null,
+      "city": "Ochodza",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://ochodza.nieruchomosci-online.pl/dom-wolnostojacy,wysoki-standard/26927339.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26527103",
+      "title": "Sprzedam Dom Bartodzieje - 103,40 m²",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 360000,
+      "pricePerM2": 3482,
+      "areaM2": 103.4,
+      "rooms": 0,
+      "floor": null,
+      "city": "Bartodzieje",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://bartodzieje.nieruchomosci-online.pl/dom-wolnostojacy,do-remontu/26527103.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
       "externalId": "27073878",
       "title": "Sprzedam Dom Łaziska - 270 m²",
       "estate": "HOUSE",
@@ -7856,6 +8064,50 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://laziska.nieruchomosci-online.pl/dom-wolnostojacy,wysoki-standard/27073878.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "27114639",
+      "title": "Sprzedam Dom Ochodza - 132,39 m²",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 869000,
+      "pricePerM2": 6564,
+      "areaM2": 132.39,
+      "rooms": 4,
+      "floor": null,
+      "city": "Ochodza",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://ochodza.nieruchomosci-online.pl/umeblowany,dom-wolnostojacy/27114639.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26505310",
+      "title": "Sprzedam Dom Kobylec - 200 m²",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 879000,
+      "pricePerM2": 4395,
+      "areaM2": 200,
+      "rooms": 7,
+      "floor": null,
+      "city": "Kobylec",
+      "street": "Dębowa",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://kobylec.nieruchomosci-online.pl/umeblowany,dom-wolnostojacy/26505310.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -7928,28 +8180,6 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "27114639",
-      "title": "Sprzedam Dom Ochodza - 132,39 m²",
-      "estate": "HOUSE",
-      "transaction": "SELL",
-      "pricePln": 869000,
-      "pricePerM2": 6564,
-      "areaM2": 132.39,
-      "rooms": 4,
-      "floor": null,
-      "city": "Ochodza",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://ochodza.nieruchomosci-online.pl/umeblowany,dom-wolnostojacy/27114639.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
       "externalId": "26675608",
       "title": "Sprzedam Dom Kobylec - 70,48 m²",
       "estate": "HOUSE",
@@ -7988,28 +8218,6 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://krosno.nieruchomosci-online.pl/dom-wolnostojacy,z-balkonem/27139745.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "26527103",
-      "title": "Sprzedam Dom Bartodzieje - 103,40 m²",
-      "estate": "HOUSE",
-      "transaction": "SELL",
-      "pricePln": 360000,
-      "pricePerM2": 3482,
-      "areaM2": 103.4,
-      "rooms": 0,
-      "floor": null,
-      "city": "Bartodzieje",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://bartodzieje.nieruchomosci-online.pl/dom-wolnostojacy,do-remontu/26527103.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -8060,72 +8268,6 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "26505310",
-      "title": "Sprzedam Dom Kobylec - 200 m²",
-      "estate": "HOUSE",
-      "transaction": "SELL",
-      "pricePln": 879000,
-      "pricePerM2": 4395,
-      "areaM2": 200,
-      "rooms": 7,
-      "floor": null,
-      "city": "Kobylec",
-      "street": "Dębowa",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://kobylec.nieruchomosci-online.pl/umeblowany,dom-wolnostojacy/26505310.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "25269006",
-      "title": "Sprzedam Dom Przysieczyn - 106 m²",
-      "estate": "HOUSE",
-      "transaction": "SELL",
-      "pricePln": 850000,
-      "pricePerM2": 8019,
-      "areaM2": 106,
-      "rooms": 4,
-      "floor": null,
-      "city": "Przysieczyn",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://przysieczyn.nieruchomosci-online.pl/dom,na-sprzedaz/25269006.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "26927339",
-      "title": "Sprzedam Dom Ochodza - 175,78 m²",
-      "estate": "HOUSE",
-      "transaction": "SELL",
-      "pricePln": 950000,
-      "pricePerM2": 5404,
-      "areaM2": 175.78,
-      "rooms": 4,
-      "floor": null,
-      "city": "Ochodza",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://ochodza.nieruchomosci-online.pl/dom-wolnostojacy,wysoki-standard/26927339.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
       "externalId": "26118558",
       "title": "Sprzedam Dom Ochodza - 71,79 m²",
       "estate": "HOUSE",
@@ -8142,50 +8284,6 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://ochodza.nieruchomosci-online.pl/dom,na-sprzedaz/26118558.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "27114510",
-      "title": "Sprzedam Dom Kaliska - 104,65 m²",
-      "estate": "HOUSE",
-      "transaction": "SELL",
-      "pricePln": 650000,
-      "pricePerM2": 6211,
-      "areaM2": 104.65,
-      "rooms": 3,
-      "floor": null,
-      "city": "Kaliska",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://kaliska.nieruchomosci-online.pl/dom,na-sprzedaz/27114510.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "26997958",
-      "title": "Sprzedam Dom Wiatrowiec - 366,60 m²",
-      "estate": "HOUSE",
-      "transaction": "SELL",
-      "pricePln": 1250000,
-      "pricePerM2": 3410,
-      "areaM2": 366.6,
-      "rooms": 6,
-      "floor": null,
-      "city": "Wiatrowiec",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wiatrowiec.nieruchomosci-online.pl/umeblowany,dom-wolnostojacy/26997958.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -10218,6 +10316,50 @@
     },
     {
       "source": "nieruchomosci-online",
+      "externalId": "26979797",
+      "title": "Sprzedam działkę Wągrowiec - 692 m²",
+      "estate": "PLOT",
+      "transaction": "SELL",
+      "pricePln": 242200,
+      "pricePerM2": 350,
+      "areaM2": 692,
+      "rooms": null,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "Straszewska",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/dzialka,budowlana,nad-rzeka/26979797.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26887981",
+      "title": "Sprzedam działkę Wągrowiec - 1 021 m²",
+      "estate": "PLOT",
+      "transaction": "SELL",
+      "pricePln": 255000,
+      "pricePerM2": 250,
+      "areaM2": 1021,
+      "rooms": null,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "Taszarowska",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/dzialka,ogrodzona/26887981.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
       "externalId": "21620502",
       "title": "Sprzedam działkę Wągrowiec - 4 497 m²",
       "estate": "PLOT",
@@ -10278,6 +10420,28 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dzialka,nad-rzeka/26897607.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "25962275",
+      "title": "Sprzedam działkę Wągrowiec - 7 555 m²",
+      "estate": "PLOT",
+      "transaction": "SELL",
+      "pricePln": 5999000,
+      "pricePerM2": 794,
+      "areaM2": 7555,
+      "rooms": null,
+      "floor": null,
+      "city": "Wągrowiec",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://wagrowiec.nieruchomosci-online.pl/dzialka,na-sprzedaz/25962275.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -10350,28 +10514,6 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "26887981",
-      "title": "Sprzedam działkę Wągrowiec - 1 021 m²",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 255000,
-      "pricePerM2": 250,
-      "areaM2": 1021,
-      "rooms": null,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "Taszarowska",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/dzialka,ogrodzona/26887981.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
       "externalId": "26389961",
       "title": "Sprzedam działkę Wągrowiec - 930 m²",
       "estate": "PLOT",
@@ -10388,28 +10530,6 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://wagrowiec.nieruchomosci-online.pl/dzialka,budowlana,pusta/26389961.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "26979797",
-      "title": "Sprzedam działkę Wągrowiec - 692 m²",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 242200,
-      "pricePerM2": 350,
-      "areaM2": 692,
-      "rooms": null,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "Straszewska",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/dzialka,budowlana,nad-rzeka/26979797.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -10504,28 +10624,6 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "25962275",
-      "title": "Sprzedam działkę Wągrowiec - 7 555 m²",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 5999000,
-      "pricePerM2": 794,
-      "areaM2": 7555,
-      "rooms": null,
-      "floor": null,
-      "city": "Wągrowiec",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://wagrowiec.nieruchomosci-online.pl/dzialka,na-sprzedaz/25962275.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
       "externalId": "26924760",
       "title": "Sprzedam działkę Kaliska - 1 036 m²",
       "estate": "PLOT",
@@ -10548,6 +10646,28 @@
     },
     {
       "source": "nieruchomosci-online",
+      "externalId": "26546473",
+      "title": "Sprzedam działkę Długa Wieś - 935 m²",
+      "estate": "PLOT",
+      "transaction": "SELL",
+      "pricePln": 154275,
+      "pricePerM2": 165,
+      "areaM2": 935,
+      "rooms": null,
+      "floor": null,
+      "city": "Długa Wieś",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://dluga-wies.nieruchomosci-online.pl/dzialka,na-sprzedaz/26546473.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
       "externalId": "26264606",
       "title": "Sprzedam działkę Kaliska - 3 492 m²",
       "estate": "PLOT",
@@ -10564,6 +10684,72 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://kaliska.nieruchomosci-online.pl/dzialka,rekreacyjna,przy-lesie/26264606.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26562971",
+      "title": "Sprzedam działkę Przysieczyn - 1 344 m²",
+      "estate": "PLOT",
+      "transaction": "SELL",
+      "pricePln": 208320,
+      "pricePerM2": 155,
+      "areaM2": 1344,
+      "rooms": null,
+      "floor": null,
+      "city": "Przysieczyn",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://przysieczyn.nieruchomosci-online.pl/dzialka,budowlana,ogrodzona/26562971.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "25818171",
+      "title": "Sprzedam działkę Długa Wieś - 2 366 m²",
+      "estate": "PLOT",
+      "transaction": "SELL",
+      "pricePln": 283920,
+      "pricePerM2": 120,
+      "areaM2": 2366,
+      "rooms": null,
+      "floor": null,
+      "city": "Długa Wieś",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://dluga-wies.nieruchomosci-online.pl/dzialka,pusta/25818171.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26432049",
+      "title": "Sprzedam działkę Kobylec - 1 238 m²",
+      "estate": "PLOT",
+      "transaction": "SELL",
+      "pricePln": 185700,
+      "pricePerM2": 150,
+      "areaM2": 1238,
+      "rooms": null,
+      "floor": null,
+      "city": "Kobylec",
+      "street": "Cynamonowa",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://kobylec.nieruchomosci-online.pl/dzialka,nad-jeziorem/26432049.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -10608,6 +10794,28 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://legowo.nieruchomosci-online.pl/dzialka,na-sprzedaz/26741218.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26946927",
+      "title": "Sprzedam działkę Ochodza - 1 296 m²",
+      "estate": "PLOT",
+      "transaction": "SELL",
+      "pricePln": 170000,
+      "pricePerM2": 131,
+      "areaM2": 1296,
+      "rooms": null,
+      "floor": null,
+      "city": "Ochodza",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://ochodza.nieruchomosci-online.pl/dzialka,na-sprzedaz/26946927.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -10746,28 +10954,6 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "26562971",
-      "title": "Sprzedam działkę Przysieczyn - 1 344 m²",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 208320,
-      "pricePerM2": 155,
-      "areaM2": 1344,
-      "rooms": null,
-      "floor": null,
-      "city": "Przysieczyn",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://przysieczyn.nieruchomosci-online.pl/dzialka,budowlana,ogrodzona/26562971.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
       "externalId": "27110374",
       "title": "Sprzedam działkę Rgielsko - 7 900 m²",
       "estate": "PLOT",
@@ -10856,28 +11042,6 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "26546473",
-      "title": "Sprzedam działkę Długa Wieś - 935 m²",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 154275,
-      "pricePerM2": 165,
-      "areaM2": 935,
-      "rooms": null,
-      "floor": null,
-      "city": "Długa Wieś",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://dluga-wies.nieruchomosci-online.pl/dzialka,na-sprzedaz/26546473.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
       "externalId": "27110396",
       "title": "Sprzedam działkę Rgielsko - 31 000 m²",
       "estate": "PLOT",
@@ -10922,50 +11086,6 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "26946927",
-      "title": "Sprzedam działkę Ochodza - 1 296 m²",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 170000,
-      "pricePerM2": 131,
-      "areaM2": 1296,
-      "rooms": null,
-      "floor": null,
-      "city": "Ochodza",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://ochodza.nieruchomosci-online.pl/dzialka,na-sprzedaz/26946927.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "25818171",
-      "title": "Sprzedam działkę Długa Wieś - 2 366 m²",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 283920,
-      "pricePerM2": 120,
-      "areaM2": 2366,
-      "rooms": null,
-      "floor": null,
-      "city": "Długa Wieś",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://dluga-wies.nieruchomosci-online.pl/dzialka,pusta/25818171.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
       "externalId": "26949480",
       "title": "Sprzedam działkę Tarnowo Pałuckie - 18 900 m²",
       "estate": "PLOT",
@@ -11004,28 +11124,6 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://kaliska.nieruchomosci-online.pl/dzialka,na-sprzedaz/25861231.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "26432049",
-      "title": "Sprzedam działkę Kobylec - 1 238 m²",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 185700,
-      "pricePerM2": 150,
-      "areaM2": 1238,
-      "rooms": null,
-      "floor": null,
-      "city": "Kobylec",
-      "street": "Cynamonowa",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://kobylec.nieruchomosci-online.pl/dzialka,nad-jeziorem/26432049.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -13178,8 +13276,8 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "27012317",
-      "title": "Sprzedam Mieszkanie Rogoźno - 55,93 m²",
+      "externalId": "27012334",
+      "title": "Sprzedam Mieszkanie Rogoźno - 54,43 m²",
       "estate": "FLAT",
       "transaction": "SELL",
       "pricePln": null,
@@ -13193,15 +13291,15 @@
       "isPrivate": false,
       "agencyName": null,
       "dateCreated": null,
-      "href": "https://rogozno.nieruchomosci-online.pl/nowe-mieszkanie,osiedle-nowe-rogozno/27012317.html",
+      "href": "https://rogozno.nieruchomosci-online.pl/nowe-mieszkanie,osiedle-nowe-rogozno/27012334.html",
       "sources": [
         "nieruchomosci-online"
       ]
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "26717383",
-      "title": "Sprzedam Mieszkanie Rogoźno - 54,06 m²",
+      "externalId": "27012292",
+      "title": "Sprzedam Mieszkanie Rogoźno - 59,45 m²",
       "estate": "FLAT",
       "transaction": "SELL",
       "pricePln": null,
@@ -13215,7 +13313,7 @@
       "isPrivate": false,
       "agencyName": null,
       "dateCreated": null,
-      "href": "https://rogozno.nieruchomosci-online.pl/nowe-mieszkanie,osiedle-nowe-rogozno/26717383.html",
+      "href": "https://rogozno.nieruchomosci-online.pl/nowe-mieszkanie,osiedle-nowe-rogozno/27012292.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -13282,6 +13380,28 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/mieszkanie,m2,nad-jeziorem/27145702.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "27139296",
+      "title": "Sprzedam Mieszkanie Rogoźno - 42,65 m²",
+      "estate": "FLAT",
+      "transaction": "SELL",
+      "pricePln": 235000,
+      "pricePerM2": 5510,
+      "areaM2": 42.65,
+      "rooms": 1,
+      "floor": null,
+      "city": "Rogoźno",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://rogozno.nieruchomosci-online.pl/mieszkanie,kawalerka,przy-lesie/27139296.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -13376,28 +13496,6 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "26840282",
-      "title": "Sprzedam Mieszkanie Rogoźno - 81,70 m²",
-      "estate": "FLAT",
-      "transaction": "SELL",
-      "pricePln": 395000,
-      "pricePerM2": 4835,
-      "areaM2": 81.7,
-      "rooms": 5,
-      "floor": null,
-      "city": "Rogoźno",
-      "street": "Wojska Polskiego",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://rogozno.nieruchomosci-online.pl/mieszkanie,z-oddzielna-kuchnia/26840282.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
       "externalId": "26969982",
       "title": "Sprzedam Mieszkanie Rogoźno - 48,03 m²",
       "estate": "FLAT",
@@ -13420,6 +13518,28 @@
     },
     {
       "source": "nieruchomosci-online",
+      "externalId": "26840282",
+      "title": "Sprzedam Mieszkanie Rogoźno - 81,70 m²",
+      "estate": "FLAT",
+      "transaction": "SELL",
+      "pricePln": 395000,
+      "pricePerM2": 4835,
+      "areaM2": 81.7,
+      "rooms": 5,
+      "floor": null,
+      "city": "Rogoźno",
+      "street": "Wojska Polskiego",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://rogozno.nieruchomosci-online.pl/mieszkanie,z-oddzielna-kuchnia/26840282.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
       "externalId": "27168799",
       "title": "Sprzedam Mieszkanie Rogoźno - 60,30 m²",
       "estate": "FLAT",
@@ -13436,28 +13556,6 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/mieszkanie,z-oddzielna-kuchnia/27168799.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "27139296",
-      "title": "Sprzedam Mieszkanie Rogoźno - 42,65 m²",
-      "estate": "FLAT",
-      "transaction": "SELL",
-      "pricePln": 235000,
-      "pricePerM2": 5510,
-      "areaM2": 42.65,
-      "rooms": 1,
-      "floor": null,
-      "city": "Rogoźno",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://rogozno.nieruchomosci-online.pl/mieszkanie,kawalerka,przy-lesie/27139296.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -14592,6 +14690,28 @@
     },
     {
       "source": "nieruchomosci-online",
+      "externalId": "27174772",
+      "title": "Sprzedam Dom Rogoźno - 180 m²",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 550000,
+      "pricePerM2": 3056,
+      "areaM2": 180,
+      "rooms": 4,
+      "floor": null,
+      "city": "Rogoźno",
+      "street": "Wojska Polskiego",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://rogozno.nieruchomosci-online.pl/dom-wolnostojacy,z-parkingiem/27174772.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
       "externalId": "26829195",
       "title": "Sprzedam Dom Rogoźno - 190 m²",
       "estate": "HOUSE",
@@ -14658,28 +14778,6 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "27174772",
-      "title": "Sprzedam Dom Rogoźno - 180 m²",
-      "estate": "HOUSE",
-      "transaction": "SELL",
-      "pricePln": 550000,
-      "pricePerM2": 3056,
-      "areaM2": 180,
-      "rooms": 4,
-      "floor": null,
-      "city": "Rogoźno",
-      "street": "Wojska Polskiego",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://rogozno.nieruchomosci-online.pl/dom-wolnostojacy,z-parkingiem/27174772.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
       "externalId": "26924293",
       "title": "Sprzedam Dom Rogoźno - 170,15 m²",
       "estate": "HOUSE",
@@ -14696,6 +14794,28 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://rogozno.nieruchomosci-online.pl/dom-wolnostojacy,surowy-otwarty/26924293.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26994544",
+      "title": "Sprzedam Dom Owczegłowy - 200 m²",
+      "estate": "HOUSE",
+      "transaction": "SELL",
+      "pricePln": 2290000,
+      "pricePerM2": 11450,
+      "areaM2": 200,
+      "rooms": 4,
+      "floor": null,
+      "city": "Owczegłowy",
+      "street": "Świerkowa",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://owczeglowy.nieruchomosci-online.pl/dom,na-sprzedaz/26994544.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -14740,28 +14860,6 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://marlewo.nieruchomosci-online.pl/dom,na-sprzedaz/26610140.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "26994544",
-      "title": "Sprzedam Dom Owczegłowy - 200 m²",
-      "estate": "HOUSE",
-      "transaction": "SELL",
-      "pricePln": 2290000,
-      "pricePerM2": 11450,
-      "areaM2": 200,
-      "rooms": 4,
-      "floor": null,
-      "city": "Owczegłowy",
-      "street": "Świerkowa",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://owczeglowy.nieruchomosci-online.pl/dom,na-sprzedaz/26994544.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -15432,6 +15530,28 @@
     },
     {
       "source": "nieruchomosci-online",
+      "externalId": "22736839",
+      "title": "Sprzedam działkę Rogoźno - 2 049 m²",
+      "estate": "PLOT",
+      "transaction": "SELL",
+      "pricePln": 204900,
+      "pricePerM2": 100,
+      "areaM2": 2049,
+      "rooms": null,
+      "floor": null,
+      "city": "Rogoźno",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://rogozno.nieruchomosci-online.pl/dzialka,pusta/22736839.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
       "externalId": "27044675",
       "title": "Sprzedam działkę Rogoźno - 810 m²",
       "estate": "PLOT",
@@ -15542,22 +15662,154 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "22736839",
-      "title": "Sprzedam działkę Rogoźno - 2 049 m²",
+      "externalId": "23030356",
+      "title": "Sprzedam działkę Garbatka - 9 303 m²",
       "estate": "PLOT",
       "transaction": "SELL",
-      "pricePln": 204900,
-      "pricePerM2": 100,
-      "areaM2": 2049,
+      "pricePln": 372120,
+      "pricePerM2": 40,
+      "areaM2": 9303,
       "rooms": null,
       "floor": null,
-      "city": "Rogoźno",
+      "city": "Garbatka",
       "street": "",
       "province": "wielkopolskie",
       "isPrivate": false,
       "agencyName": null,
       "dateCreated": null,
-      "href": "https://rogozno.nieruchomosci-online.pl/dzialka,pusta/22736839.html",
+      "href": "https://garbatka.nieruchomosci-online.pl/dzialka,inwestycyjna,ogrodzona/23030356.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "27145215",
+      "title": "Sprzedam działkę Boguniewo - 1 158 m²",
+      "estate": "PLOT",
+      "transaction": "SELL",
+      "pricePln": 110000,
+      "pricePerM2": 95,
+      "areaM2": 1158,
+      "rooms": null,
+      "floor": null,
+      "city": "Boguniewo",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://boguniewo.nieruchomosci-online.pl/dzialka,budowlana,nad-jeziorem/27145215.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26918440",
+      "title": "Sprzedam działkę Grudna - 5 040 m²",
+      "estate": "PLOT",
+      "transaction": "SELL",
+      "pricePln": 349000,
+      "pricePerM2": 69,
+      "areaM2": 5040,
+      "rooms": null,
+      "floor": null,
+      "city": "Grudna",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://grudna.nieruchomosci-online.pl/dzialka,budowlana,przy-lesie/26918440.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26582042",
+      "title": "Sprzedam działkę Międzylesie - 1 214 m²",
+      "estate": "PLOT",
+      "transaction": "SELL",
+      "pricePln": 146000,
+      "pricePerM2": 120,
+      "areaM2": 1214,
+      "rooms": null,
+      "floor": null,
+      "city": "Międzylesie",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://miedzylesie.nieruchomosci-online.pl/dzialka,budowlana,pusta/26582042.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "24826585",
+      "title": "Sprzedam działkę Międzylesie - 15 794 m²",
+      "estate": "PLOT",
+      "transaction": "SELL",
+      "pricePln": 789700,
+      "pricePerM2": 50,
+      "areaM2": 15794,
+      "rooms": null,
+      "floor": null,
+      "city": "Międzylesie",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://miedzylesie.nieruchomosci-online.pl/dzialka,nad-jeziorem/24826585.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "27148383",
+      "title": "Sprzedam działkę Gościejewo - 1 060 m²",
+      "estate": "PLOT",
+      "transaction": "SELL",
+      "pricePln": 99000,
+      "pricePerM2": 93,
+      "areaM2": 1060,
+      "rooms": null,
+      "floor": null,
+      "city": "Gościejewo",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://gosciejewo.nieruchomosci-online.pl/dzialka,budowlana,przy-lesie/27148383.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26214146",
+      "title": "Sprzedam działkę Garbatka - 12 004 m²",
+      "estate": "PLOT",
+      "transaction": "SELL",
+      "pricePln": 480160,
+      "pricePerM2": 40,
+      "areaM2": 12004,
+      "rooms": null,
+      "floor": null,
+      "city": "Garbatka",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://garbatka.nieruchomosci-online.pl/dzialka,na-sprzedaz/26214146.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -15602,6 +15854,28 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://studzieniec.nieruchomosci-online.pl/dzialka,na-sprzedaz/26482199.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "27027081",
+      "title": "Sprzedam działkę Studzieniec - 1 000 m²",
+      "estate": "PLOT",
+      "transaction": "SELL",
+      "pricePln": 100000,
+      "pricePerM2": 100,
+      "areaM2": 1000,
+      "rooms": null,
+      "floor": null,
+      "city": "Studzieniec",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://studzieniec.nieruchomosci-online.pl/dzialka,nad-jeziorem/27027081.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -15668,6 +15942,50 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://grudna.nieruchomosci-online.pl/dzialka,pusta/26209936.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "27122690",
+      "title": "Sprzedam działkę Sierniki - 406 m²",
+      "estate": "PLOT",
+      "transaction": "SELL",
+      "pricePln": 80000,
+      "pricePerM2": 197,
+      "areaM2": 406,
+      "rooms": null,
+      "floor": null,
+      "city": "Sierniki",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://sierniki.nieruchomosci-online.pl/dzialka,nad-jeziorem/27122690.html",
+      "sources": [
+        "nieruchomosci-online"
+      ]
+    },
+    {
+      "source": "nieruchomosci-online",
+      "externalId": "26428527",
+      "title": "Sprzedam działkę Wełna - 3 912 m²",
+      "estate": "PLOT",
+      "transaction": "SELL",
+      "pricePln": 528100,
+      "pricePerM2": 135,
+      "areaM2": 3912,
+      "rooms": null,
+      "floor": null,
+      "city": "Wełna",
+      "street": "",
+      "province": "wielkopolskie",
+      "isPrivate": false,
+      "agencyName": null,
+      "dateCreated": null,
+      "href": "https://welna.nieruchomosci-online.pl/dzialka,przy-lesie/26428527.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -15762,28 +16080,6 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "26428527",
-      "title": "Sprzedam działkę Wełna - 3 912 m²",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 528100,
-      "pricePerM2": 135,
-      "areaM2": 3912,
-      "rooms": null,
-      "floor": null,
-      "city": "Wełna",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://welna.nieruchomosci-online.pl/dzialka,przy-lesie/26428527.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
       "externalId": "26801420",
       "title": "Sprzedam działkę Owczegłowy - 1 271 m²",
       "estate": "PLOT",
@@ -15844,72 +16140,6 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://dziewcza-struga.nieruchomosci-online.pl/dzialka,inwestycyjna,przy-lesie/26277855.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "27148383",
-      "title": "Sprzedam działkę Gościejewo - 1 060 m²",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 99000,
-      "pricePerM2": 93,
-      "areaM2": 1060,
-      "rooms": null,
-      "floor": null,
-      "city": "Gościejewo",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://gosciejewo.nieruchomosci-online.pl/dzialka,budowlana,przy-lesie/27148383.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "27145215",
-      "title": "Sprzedam działkę Boguniewo - 1 158 m²",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 110000,
-      "pricePerM2": 95,
-      "areaM2": 1158,
-      "rooms": null,
-      "floor": null,
-      "city": "Boguniewo",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://boguniewo.nieruchomosci-online.pl/dzialka,budowlana,nad-jeziorem/27145215.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "27122690",
-      "title": "Sprzedam działkę Sierniki - 406 m²",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 80000,
-      "pricePerM2": 197,
-      "areaM2": 406,
-      "rooms": null,
-      "floor": null,
-      "city": "Sierniki",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://sierniki.nieruchomosci-online.pl/dzialka,nad-jeziorem/27122690.html",
       "sources": [
         "nieruchomosci-online"
       ]
@@ -15982,94 +16212,6 @@
     },
     {
       "source": "nieruchomosci-online",
-      "externalId": "23030356",
-      "title": "Sprzedam działkę Garbatka - 9 303 m²",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 372120,
-      "pricePerM2": 40,
-      "areaM2": 9303,
-      "rooms": null,
-      "floor": null,
-      "city": "Garbatka",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://garbatka.nieruchomosci-online.pl/dzialka,inwestycyjna,ogrodzona/23030356.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "24826585",
-      "title": "Sprzedam działkę Międzylesie - 15 794 m²",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 789700,
-      "pricePerM2": 50,
-      "areaM2": 15794,
-      "rooms": null,
-      "floor": null,
-      "city": "Międzylesie",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://miedzylesie.nieruchomosci-online.pl/dzialka,nad-jeziorem/24826585.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "27027081",
-      "title": "Sprzedam działkę Studzieniec - 1 000 m²",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 100000,
-      "pricePerM2": 100,
-      "areaM2": 1000,
-      "rooms": null,
-      "floor": null,
-      "city": "Studzieniec",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://studzieniec.nieruchomosci-online.pl/dzialka,nad-jeziorem/27027081.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "26918440",
-      "title": "Sprzedam działkę Grudna - 5 040 m²",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 349000,
-      "pricePerM2": 69,
-      "areaM2": 5040,
-      "rooms": null,
-      "floor": null,
-      "city": "Grudna",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://grudna.nieruchomosci-online.pl/dzialka,budowlana,przy-lesie/26918440.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
       "externalId": "27151205",
       "title": "Sprzedam działkę Gościejewo - 15 000 m²",
       "estate": "PLOT",
@@ -16086,50 +16228,6 @@
       "agencyName": null,
       "dateCreated": null,
       "href": "https://gosciejewo.nieruchomosci-online.pl/dzialka,rolna,pusta/27151205.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "26582042",
-      "title": "Sprzedam działkę Międzylesie - 1 214 m²",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 146000,
-      "pricePerM2": 120,
-      "areaM2": 1214,
-      "rooms": null,
-      "floor": null,
-      "city": "Międzylesie",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://miedzylesie.nieruchomosci-online.pl/dzialka,budowlana,pusta/26582042.html",
-      "sources": [
-        "nieruchomosci-online"
-      ]
-    },
-    {
-      "source": "nieruchomosci-online",
-      "externalId": "26214146",
-      "title": "Sprzedam działkę Garbatka - 12 004 m²",
-      "estate": "PLOT",
-      "transaction": "SELL",
-      "pricePln": 480160,
-      "pricePerM2": 40,
-      "areaM2": 12004,
-      "rooms": null,
-      "floor": null,
-      "city": "Garbatka",
-      "street": "",
-      "province": "wielkopolskie",
-      "isPrivate": false,
-      "agencyName": null,
-      "dateCreated": null,
-      "href": "https://garbatka.nieruchomosci-online.pl/dzialka,na-sprzedaz/26214146.html",
       "sources": [
         "nieruchomosci-online"
       ]
