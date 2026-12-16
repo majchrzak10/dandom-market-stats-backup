@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-16T02:30:45.129Z",
+  "generatedAt": "2026-12-16T17:27:32.268Z",
   "kpi": {
     "date": "2026-12-16",
-    "totalOffers": 66,
-    "sale": 63,
-    "rent": 3,
-    "avgPrice": 444163,
-    "medianPrice": 310580,
-    "avgPricePerM2": 3489,
-    "totalActiveValue": 27986994,
+    "totalOffers": 70,
+    "sale": 66,
+    "rent": 4,
+    "avgPrice": 448822,
+    "medianPrice": 311130,
+    "avgPricePerM2": 3616,
+    "totalActiveValue": 29628694,
     "byCategory": {
       "DZIAŁKA": 23,
-      "DOM": 21,
-      "MIESZKANIE": 19,
+      "DOM": 23,
+      "MIESZKANIE": 21,
       "LOKAL": 2,
       "OBIEKT": 1
     }
@@ -359,188 +359,20 @@
         "key": "2026-09-17",
         "start": "2026-09-04",
         "end": "2026-09-17",
-        "total": 82,
-        "sale": 81,
+        "total": 84,
+        "sale": 83,
         "byCategory": {
           "DZIAŁKA": 30,
-          "DOM": 24,
+          "DOM": 26,
           "MIESZKANIE": 25,
           "LOKAL": 2,
           "OBIEKT": 1
         },
-        "medianPrice": 319000,
-        "avgPrice": 435461,
-        "medianPricePerM2": 4089,
-        "avgDaysOnMarket": 180,
-        "medianDaysOnMarket": 92,
-        "topCities": [
-          {
-            "city": "WĄGROWIEC",
-            "count": 21
-          },
-          {
-            "city": "ROGOŹNO",
-            "count": 18
-          },
-          {
-            "city": "GARBATKA",
-            "count": 2
-          },
-          {
-            "city": "KALISKA",
-            "count": 2
-          },
-          {
-            "city": "ZBIETKA",
-            "count": 2
-          }
-        ],
-        "beforeTracking": false
-      },
-      {
-        "key": "2026-10-01",
-        "start": "2026-09-18",
-        "end": "2026-10-01",
-        "total": 85,
-        "sale": 84,
-        "byCategory": {
-          "DZIAŁKA": 29,
-          "DOM": 25,
-          "MIESZKANIE": 28,
-          "LOKAL": 2,
-          "OBIEKT": 1
-        },
-        "medianPrice": 305340,
-        "avgPrice": 430230,
-        "medianPricePerM2": 4147,
+        "medianPrice": 320000,
+        "avgPrice": 443040,
+        "medianPricePerM2": 4116,
         "avgDaysOnMarket": 176,
-        "medianDaysOnMarket": 94,
-        "topCities": [
-          {
-            "city": "WĄGROWIEC",
-            "count": 22
-          },
-          {
-            "city": "ROGOŹNO",
-            "count": 20
-          },
-          {
-            "city": "GARBATKA",
-            "count": 2
-          },
-          {
-            "city": "KALISKA",
-            "count": 2
-          },
-          {
-            "city": "ZBIETKA",
-            "count": 2
-          }
-        ],
-        "beforeTracking": false
-      },
-      {
-        "key": "2026-10-15",
-        "start": "2026-10-02",
-        "end": "2026-10-15",
-        "total": 84,
-        "sale": 83,
-        "byCategory": {
-          "DZIAŁKA": 28,
-          "DOM": 24,
-          "MIESZKANIE": 29,
-          "LOKAL": 2,
-          "OBIEKT": 1
-        },
-        "medianPrice": 299000,
-        "avgPrice": 426021,
-        "medianPricePerM2": 4242,
-        "avgDaysOnMarket": 181,
-        "medianDaysOnMarket": 103,
-        "topCities": [
-          {
-            "city": "WĄGROWIEC",
-            "count": 26
-          },
-          {
-            "city": "ROGOŹNO",
-            "count": 18
-          },
-          {
-            "city": "GARBATKA",
-            "count": 2
-          },
-          {
-            "city": "KALISKA",
-            "count": 2
-          },
-          {
-            "city": "ZBIETKA",
-            "count": 2
-          }
-        ],
-        "beforeTracking": false
-      },
-      {
-        "key": "2026-10-29",
-        "start": "2026-10-16",
-        "end": "2026-10-29",
-        "total": 83,
-        "sale": 81,
-        "byCategory": {
-          "DZIAŁKA": 27,
-          "DOM": 25,
-          "MIESZKANIE": 28,
-          "LOKAL": 2,
-          "OBIEKT": 1
-        },
-        "medianPrice": 299000,
-        "avgPrice": 432478,
-        "medianPricePerM2": 4242,
-        "avgDaysOnMarket": 189,
-        "medianDaysOnMarket": 106,
-        "topCities": [
-          {
-            "city": "WĄGROWIEC",
-            "count": 25
-          },
-          {
-            "city": "ROGOŹNO",
-            "count": 17
-          },
-          {
-            "city": "GARBATKA",
-            "count": 2
-          },
-          {
-            "city": "KALISKA",
-            "count": 2
-          },
-          {
-            "city": "ZBIETKA",
-            "count": 2
-          }
-        ],
-        "beforeTracking": false
-      },
-      {
-        "key": "2026-11-12",
-        "start": "2026-10-30",
-        "end": "2026-11-12",
-        "total": 80,
-        "sale": 78,
-        "byCategory": {
-          "DZIAŁKA": 27,
-          "DOM": 24,
-          "MIESZKANIE": 26,
-          "LOKAL": 2,
-          "OBIEKT": 1
-        },
-        "medianPrice": 304500,
-        "avgPrice": 438496,
-        "medianPricePerM2": 4249,
-        "avgDaysOnMarket": 208,
-        "medianDaysOnMarket": 125,
+        "medianDaysOnMarket": 92,
         "topCities": [
           {
             "city": "WĄGROWIEC",
@@ -566,23 +398,233 @@
         "beforeTracking": false
       },
       {
+        "key": "2026-10-01",
+        "start": "2026-09-18",
+        "end": "2026-10-01",
+        "total": 87,
+        "sale": 86,
+        "byCategory": {
+          "DZIAŁKA": 29,
+          "DOM": 27,
+          "MIESZKANIE": 28,
+          "LOKAL": 2,
+          "OBIEKT": 1
+        },
+        "medianPrice": 315340,
+        "avgPrice": 437667,
+        "medianPricePerM2": 4205,
+        "avgDaysOnMarket": 172,
+        "medianDaysOnMarket": 92,
+        "topCities": [
+          {
+            "city": "WĄGROWIEC",
+            "count": 24
+          },
+          {
+            "city": "ROGOŹNO",
+            "count": 20
+          },
+          {
+            "city": "GARBATKA",
+            "count": 2
+          },
+          {
+            "city": "KALISKA",
+            "count": 2
+          },
+          {
+            "city": "ZBIETKA",
+            "count": 2
+          }
+        ],
+        "beforeTracking": false
+      },
+      {
+        "key": "2026-10-15",
+        "start": "2026-10-02",
+        "end": "2026-10-15",
+        "total": 86,
+        "sale": 85,
+        "byCategory": {
+          "DZIAŁKA": 28,
+          "DOM": 26,
+          "MIESZKANIE": 29,
+          "LOKAL": 2,
+          "OBIEKT": 1
+        },
+        "medianPrice": 299000,
+        "avgPrice": 433644,
+        "medianPricePerM2": 4256,
+        "avgDaysOnMarket": 178,
+        "medianDaysOnMarket": 97,
+        "topCities": [
+          {
+            "city": "WĄGROWIEC",
+            "count": 28
+          },
+          {
+            "city": "ROGOŹNO",
+            "count": 18
+          },
+          {
+            "city": "GARBATKA",
+            "count": 2
+          },
+          {
+            "city": "KALISKA",
+            "count": 2
+          },
+          {
+            "city": "ZBIETKA",
+            "count": 2
+          }
+        ],
+        "beforeTracking": false
+      },
+      {
+        "key": "2026-10-29",
+        "start": "2026-10-16",
+        "end": "2026-10-29",
+        "total": 85,
+        "sale": 83,
+        "byCategory": {
+          "DZIAŁKA": 27,
+          "DOM": 27,
+          "MIESZKANIE": 28,
+          "LOKAL": 2,
+          "OBIEKT": 1
+        },
+        "medianPrice": 299000,
+        "avgPrice": 440129,
+        "medianPricePerM2": 4256,
+        "avgDaysOnMarket": 186,
+        "medianDaysOnMarket": 104,
+        "topCities": [
+          {
+            "city": "WĄGROWIEC",
+            "count": 27
+          },
+          {
+            "city": "ROGOŹNO",
+            "count": 17
+          },
+          {
+            "city": "GARBATKA",
+            "count": 2
+          },
+          {
+            "city": "KALISKA",
+            "count": 2
+          },
+          {
+            "city": "ZBIETKA",
+            "count": 2
+          }
+        ],
+        "beforeTracking": false
+      },
+      {
+        "key": "2026-11-12",
+        "start": "2026-10-30",
+        "end": "2026-11-12",
+        "total": 82,
+        "sale": 80,
+        "byCategory": {
+          "DZIAŁKA": 27,
+          "DOM": 26,
+          "MIESZKANIE": 26,
+          "LOKAL": 2,
+          "OBIEKT": 1
+        },
+        "medianPrice": 310840,
+        "avgPrice": 446284,
+        "medianPricePerM2": 4370,
+        "avgDaysOnMarket": 204,
+        "medianDaysOnMarket": 121,
+        "topCities": [
+          {
+            "city": "WĄGROWIEC",
+            "count": 25
+          },
+          {
+            "city": "ROGOŹNO",
+            "count": 18
+          },
+          {
+            "city": "GARBATKA",
+            "count": 2
+          },
+          {
+            "city": "KALISKA",
+            "count": 2
+          },
+          {
+            "city": "ZBIETKA",
+            "count": 2
+          }
+        ],
+        "beforeTracking": false
+      },
+      {
         "key": "2026-11-26",
         "start": "2026-11-13",
         "end": "2026-11-26",
-        "total": 75,
-        "sale": 72,
+        "total": 77,
+        "sale": 74,
         "byCategory": {
           "DZIAŁKA": 26,
-          "DOM": 23,
+          "DOM": 25,
           "MIESZKANIE": 23,
           "LOKAL": 2,
           "OBIEKT": 1
         },
-        "medianPrice": 304790,
-        "avgPrice": 450559,
-        "medianPricePerM2": 4179,
-        "avgDaysOnMarket": 217,
-        "medianDaysOnMarket": 134,
+        "medianPrice": 311130,
+        "avgPrice": 458652,
+        "medianPricePerM2": 4249,
+        "avgDaysOnMarket": 213,
+        "medianDaysOnMarket": 132,
+        "topCities": [
+          {
+            "city": "WĄGROWIEC",
+            "count": 24
+          },
+          {
+            "city": "ROGOŹNO",
+            "count": 16
+          },
+          {
+            "city": "GARBATKA",
+            "count": 2
+          },
+          {
+            "city": "KALISKA",
+            "count": 2
+          },
+          {
+            "city": "ZBIETKA",
+            "count": 2
+          }
+        ],
+        "beforeTracking": false
+      },
+      {
+        "key": "2026-12-10",
+        "start": "2026-11-27",
+        "end": "2026-12-10",
+        "total": 72,
+        "sale": 69,
+        "byCategory": {
+          "DZIAŁKA": 26,
+          "DOM": 23,
+          "MIESZKANIE": 20,
+          "LOKAL": 2,
+          "OBIEKT": 1
+        },
+        "medianPrice": 299000,
+        "avgPrice": 436583,
+        "medianPricePerM2": 4089,
+        "avgDaysOnMarket": 224,
+        "medianDaysOnMarket": 128,
         "topCities": [
           {
             "city": "WĄGROWIEC",
@@ -608,69 +650,27 @@
         "beforeTracking": false
       },
       {
-        "key": "2026-12-10",
-        "start": "2026-11-27",
-        "end": "2026-12-10",
-        "total": 70,
-        "sale": 67,
-        "byCategory": {
-          "DZIAŁKA": 26,
-          "DOM": 21,
-          "MIESZKANIE": 20,
-          "LOKAL": 2,
-          "OBIEKT": 1
-        },
-        "medianPrice": 299000,
-        "avgPrice": 427227,
-        "medianPricePerM2": 3937,
-        "avgDaysOnMarket": 228,
-        "medianDaysOnMarket": 138,
-        "topCities": [
-          {
-            "city": "WĄGROWIEC",
-            "count": 20
-          },
-          {
-            "city": "ROGOŹNO",
-            "count": 16
-          },
-          {
-            "city": "GARBATKA",
-            "count": 2
-          },
-          {
-            "city": "KALISKA",
-            "count": 2
-          },
-          {
-            "city": "ZBIETKA",
-            "count": 2
-          }
-        ],
-        "beforeTracking": false
-      },
-      {
         "key": "2026-12-24",
         "start": "2026-12-11",
         "end": "2026-12-24",
-        "total": 67,
-        "sale": 64,
+        "total": 71,
+        "sale": 67,
         "byCategory": {
           "DZIAŁKA": 24,
-          "DOM": 21,
-          "MIESZKANIE": 19,
+          "DOM": 23,
+          "MIESZKANIE": 21,
           "LOKAL": 2,
           "OBIEKT": 1
         },
-        "medianPrice": 304790,
-        "avgPrice": 439238,
-        "medianPricePerM2": 4013,
-        "avgDaysOnMarket": 238,
-        "medianDaysOnMarket": 149,
+        "medianPrice": 310580,
+        "avgPrice": 444048,
+        "medianPricePerM2": 4116,
+        "avgDaysOnMarket": 228,
+        "medianDaysOnMarket": 127,
         "topCities": [
           {
             "city": "WĄGROWIEC",
-            "count": 19
+            "count": 23
           },
           {
             "city": "ROGOŹNO",
@@ -1139,16 +1139,16 @@
         "key": "2026-10-29",
         "start": "2026-10-16",
         "end": "2026-10-29",
-        "total": 211,
-        "sale": 211,
+        "total": 212,
+        "sale": 212,
         "byCategory": {
           "MIESZKANIE": 92,
-          "DOM": 45,
+          "DOM": 46,
           "DZIAŁKA": 74
         },
-        "medianPrice": 305900,
-        "avgPrice": 557666,
-        "medianPricePerM2": 4551,
+        "medianPrice": 307181,
+        "avgPrice": 557347,
+        "medianPricePerM2": 4567,
         "avgDaysOnMarket": 161,
         "medianDaysOnMarket": 63,
         "topCities": [
@@ -1158,7 +1158,7 @@
           },
           {
             "city": "ROGOŹNO",
-            "count": 21
+            "count": 22
           },
           {
             "city": "POZNAŃ",
@@ -1171,16 +1171,16 @@
         "key": "2026-11-12",
         "start": "2026-10-30",
         "end": "2026-11-12",
-        "total": 197,
-        "sale": 197,
+        "total": 198,
+        "sale": 198,
         "byCategory": {
           "MIESZKANIE": 86,
-          "DOM": 46,
+          "DOM": 47,
           "DZIAŁKA": 65
         },
-        "medianPrice": 320000,
-        "avgPrice": 511672,
-        "medianPricePerM2": 4582,
+        "medianPrice": 323000,
+        "avgPrice": 511563,
+        "medianPricePerM2": 4589,
         "avgDaysOnMarket": 171,
         "medianDaysOnMarket": 73,
         "topCities": [
@@ -1190,7 +1190,7 @@
           },
           {
             "city": "ROGOŹNO",
-            "count": 16
+            "count": 17
           },
           {
             "city": "POZNAŃ",
@@ -1203,17 +1203,17 @@
         "key": "2026-11-26",
         "start": "2026-11-13",
         "end": "2026-11-26",
-        "total": 187,
-        "sale": 187,
+        "total": 188,
+        "sale": 188,
         "byCategory": {
           "MIESZKANIE": 85,
-          "DOM": 44,
+          "DOM": 45,
           "DZIAŁKA": 58
         },
         "medianPrice": 330000,
-        "avgPrice": 459336,
-        "medianPricePerM2": 4596,
-        "avgDaysOnMarket": 172,
+        "avgPrice": 459499,
+        "medianPricePerM2": 4603,
+        "avgDaysOnMarket": 171,
         "medianDaysOnMarket": 87,
         "topCities": [
           {
@@ -1222,7 +1222,7 @@
           },
           {
             "city": "ROGOŹNO",
-            "count": 16
+            "count": 17
           },
           {
             "city": "POZNAŃ",
@@ -1235,18 +1235,18 @@
         "key": "2026-12-10",
         "start": "2026-11-27",
         "end": "2026-12-10",
-        "total": 180,
-        "sale": 180,
+        "total": 182,
+        "sale": 182,
         "byCategory": {
-          "DOM": 47,
-          "DZIAŁKA": 56,
+          "DOM": 48,
+          "DZIAŁKA": 57,
           "MIESZKANIE": 77
         },
-        "medianPrice": 348366,
-        "avgPrice": 545430,
+        "medianPrice": 350522,
+        "avgPrice": 544101,
         "medianPricePerM2": 4613,
-        "avgDaysOnMarket": 169,
-        "medianDaysOnMarket": 89,
+        "avgDaysOnMarket": 172,
+        "medianDaysOnMarket": 92,
         "topCities": [
           {
             "city": "WĄGROWIEC",
@@ -1254,7 +1254,7 @@
           },
           {
             "city": "ROGOŹNO",
-            "count": 15
+            "count": 16
           }
         ],
         "beforeTracking": false
@@ -1263,26 +1263,26 @@
         "key": "2026-12-24",
         "start": "2026-12-11",
         "end": "2026-12-24",
-        "total": 744,
-        "sale": 744,
+        "total": 748,
+        "sale": 748,
         "byCategory": {
-          "DOM": 233,
-          "DZIAŁKA": 253,
+          "DOM": 238,
+          "DZIAŁKA": 252,
           "MIESZKANIE": 258
         },
-        "medianPrice": 346731,
-        "avgPrice": 565332,
-        "medianPricePerM2": 3009,
+        "medianPrice": 346780,
+        "avgPrice": 566107,
+        "medianPricePerM2": 3027,
         "avgDaysOnMarket": 49,
         "medianDaysOnMarket": 8,
         "topCities": [
           {
             "city": "WĄGROWIEC",
-            "count": 378
+            "count": 379
           },
           {
             "city": "ROGOŹNO",
-            "count": 152
+            "count": 153
           },
           {
             "city": "KOBYLEC",
@@ -1300,24 +1300,36 @@
         "beforeTracking": false
       }
     ],
-    "totalOffers": 1795
+    "totalOffers": 1801
   },
   "benchmark": {
     "competitor": {
       "source": "konkurencja",
-      "totalCompetitorOffers": 744,
+      "totalCompetitorOffers": 748,
       "comparison": [
         {
           "category": "MIESZKANIE",
           "city": "WĄGROWIEC",
-          "ourCount": 9,
+          "ourCount": 11,
           "competitorCount": 132,
-          "ourMedianPrice": 265000,
+          "ourMedianPrice": 229000,
           "competitorMedianPrice": 330000,
-          "priceDiffPct": -19.7,
-          "ourMedianPricePerM2": 5863,
+          "priceDiffPct": -30.6,
+          "ourMedianPricePerM2": 5369,
           "competitorMedianPricePerM2": 6799,
-          "pricePerM2DiffPct": -13.8
+          "pricePerM2DiffPct": -21
+        },
+        {
+          "category": "DOM",
+          "city": "WĄGROWIEC",
+          "ourCount": 9,
+          "competitorCount": 134,
+          "ourMedianPrice": 740000,
+          "competitorMedianPrice": 535000,
+          "priceDiffPct": 38.3,
+          "ourMedianPricePerM2": 6125,
+          "competitorMedianPricePerM2": 2775,
+          "pricePerM2DiffPct": 120.7
         },
         {
           "category": "MIESZKANIE",
@@ -1333,27 +1345,15 @@
         },
         {
           "category": "DOM",
-          "city": "WĄGROWIEC",
-          "ourCount": 7,
-          "competitorCount": 132,
-          "ourMedianPrice": 600000,
-          "competitorMedianPrice": 509500,
-          "priceDiffPct": 17.8,
-          "ourMedianPricePerM2": 5825,
-          "competitorMedianPricePerM2": 2762,
-          "pricePerM2DiffPct": 110.9
-        },
-        {
-          "category": "DOM",
           "city": "ROGOŹNO",
           "ourCount": 5,
-          "competitorCount": 39,
+          "competitorCount": 40,
           "ourMedianPrice": 469000,
-          "competitorMedianPrice": 455000,
-          "priceDiffPct": 3.1,
+          "competitorMedianPrice": 462000,
+          "priceDiffPct": 1.5,
           "ourMedianPricePerM2": 3056,
-          "competitorMedianPricePerM2": 3298,
-          "pricePerM2DiffPct": -7.3
+          "competitorMedianPricePerM2": 3346,
+          "pricePerM2DiffPct": -8.7
         },
         {
           "category": "DZIAŁKA",
@@ -1395,10 +1395,10 @@
           "category": "DZIAŁKA",
           "city": "WĄGROWIEC",
           "ourCount": 2,
-          "competitorCount": 114,
+          "competitorCount": 113,
           "ourMedianPrice": 161000,
-          "competitorMedianPrice": 257000,
-          "priceDiffPct": -37.4,
+          "competitorMedianPrice": 255000,
+          "priceDiffPct": -36.9,
           "ourMedianPricePerM2": 238,
           "competitorMedianPricePerM2": 100,
           "pricePerM2DiffPct": 138
@@ -1478,35 +1478,35 @@
       ]
     },
     "sourceCounts": {
-      "olx+otodom": 24,
+      "olx+otodom": 26,
       "otodom": 118,
       "olx": 31,
       "nieruchomosci-online+olx": 2,
-      "nieruchomosci-online": 569
+      "nieruchomosci-online": 571
     }
   },
   "competitorAgents": {
-    "total": 744,
-    "private": 42,
-    "unknown": 582,
-    "knownAgent": 120,
+    "total": 748,
+    "private": 40,
+    "unknown": 585,
+    "knownAgent": 123,
     "byAgency": [
       {
         "name": "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
-        "count": 25,
-        "totalValue": 9910360,
+        "count": 28,
+        "totalValue": 11550360,
         "isOurs": true
       },
       {
         "name": "Phinance S.A.",
-        "count": 16,
-        "totalValue": 5395633,
+        "count": 15,
+        "totalValue": 4975933,
         "isOurs": false
       },
       {
         "name": "SOHO Nieruchomości Katarzyna Wajnert",
-        "count": 10,
-        "totalValue": 2982000,
+        "count": 11,
+        "totalValue": 3341000,
         "isOurs": false
       },
       {
@@ -14216,24 +14216,24 @@
     },
     {
       "date": "2026-12-16",
-      "total": 744,
-      "private": 42,
-      "unknown": 582,
-      "knownAgent": 120,
+      "total": 748,
+      "private": 40,
+      "unknown": 585,
+      "knownAgent": 123,
       "topAgencies": [
         {
           "name": "DAN-DOM Biuro Obrotu Nieruchomościami Danuta Majchrzak",
-          "count": 25,
+          "count": 28,
           "isOurs": true
         },
         {
           "name": "Phinance S.A.",
-          "count": 16,
+          "count": 15,
           "isOurs": false
         },
         {
           "name": "SOHO Nieruchomości Katarzyna Wajnert",
-          "count": 10,
+          "count": 11,
           "isOurs": false
         },
         {
@@ -15549,8 +15549,8 @@
     },
     {
       "date": "2026-12-16",
-      "total": 66,
-      "added": 0,
+      "total": 70,
+      "added": 4,
       "removed": 0
     }
   ],
@@ -15565,17 +15565,17 @@
       },
       {
         "key": "DOM",
-        "count": 21,
-        "avgPrice": 735619,
-        "medianPrice": 600000,
-        "avgPricePerM2": 4931
+        "count": 23,
+        "avgPrice": 736870,
+        "medianPrice": 740000,
+        "avgPricePerM2": 5133
       },
       {
         "key": "MIESZKANIE",
-        "count": 16,
-        "avgPrice": 280871,
-        "medianPrice": 292000,
-        "avgPricePerM2": 6294
+        "count": 17,
+        "avgPrice": 272585,
+        "medianPrice": 285000,
+        "avgPricePerM2": 6179
       },
       {
         "key": "LOKAL",
@@ -15595,10 +15595,10 @@
     "byCity": [
       {
         "key": "WĄGROWIEC",
-        "count": 17,
-        "avgPrice": 488727,
-        "medianPrice": 439000,
-        "avgPricePerM2": 5573
+        "count": 20,
+        "avgPrice": 497418,
+        "medianPrice": 464500,
+        "avgPricePerM2": 5680
       },
       {
         "key": "ROGOŹNO",
@@ -15785,18 +15785,18 @@
     ],
     "byRooms": [
       {
+        "key": "4 pok.",
+        "count": 10,
+        "avgPrice": 622200,
+        "medianPrice": 660000,
+        "avgPricePerM2": 5985
+      },
+      {
         "key": "3 pok.",
         "count": 9,
         "avgPrice": 330509,
         "medianPrice": 310580,
         "avgPricePerM2": 6468
-      },
-      {
-        "key": "4 pok.",
-        "count": 8,
-        "avgPrice": 590250,
-        "medianPrice": 565000,
-        "avgPricePerM2": 5667
       },
       {
         "key": "2 pok.",
@@ -15820,18 +15820,18 @@
         "avgPricePerM2": 4153
       },
       {
+        "key": "1 pok.",
+        "count": 3,
+        "avgPrice": 151333,
+        "medianPrice": 140000,
+        "avgPricePerM2": 5702
+      },
+      {
         "key": "7 pok.",
         "count": 2,
         "avgPrice": 1645000,
         "medianPrice": 1645000,
         "avgPricePerM2": 4749
-      },
-      {
-        "key": "1 pok.",
-        "count": 2,
-        "avgPrice": 157000,
-        "medianPrice": 157000,
-        "avgPricePerM2": 6386
       }
     ]
   },
@@ -16944,25 +16944,49 @@
     },
     {
       "signature": "334/6093/ODS",
-      "title": "DOM · WĄGROWIEC",
+      "title": "Dom w stanie deweloperskim Osada blisko lasu",
       "city": "WĄGROWIEC",
       "pricePln": 760000,
       "category": "DOM",
       "listedAt": "2026-09-17",
-      "lastModifiedAt": "2026-12-01",
+      "lastModifiedAt": "2026-12-16",
       "firstSeenAt": "2026-10-12",
       "daysOnMarket": 90,
       "dataSource": "asari"
     },
     {
       "signature": "336/6093/ODS",
-      "title": "DOM · WĄGROWIEC",
+      "title": "Dom w stanie deweloperskim Osada blisko lasu",
       "city": "WĄGROWIEC",
       "pricePln": 580000,
       "category": "DOM",
       "listedAt": "2026-09-17",
-      "lastModifiedAt": "2026-10-12",
+      "lastModifiedAt": "2026-12-16",
       "firstSeenAt": "2026-10-12",
+      "daysOnMarket": 90,
+      "dataSource": "asari"
+    },
+    {
+      "signature": "335/6093/ODS",
+      "title": "Stan deweloperski Osada dom blisko lasu",
+      "city": "WĄGROWIEC",
+      "pricePln": 740000,
+      "category": "DOM",
+      "listedAt": "2026-09-17",
+      "lastModifiedAt": "2026-12-16",
+      "firstSeenAt": "2026-12-16",
+      "daysOnMarket": 90,
+      "dataSource": "asari"
+    },
+    {
+      "signature": "338/6093/ODS",
+      "title": "Dom w stanie deweloperskim Osada blisko las",
+      "city": "WĄGROWIEC",
+      "pricePln": 760000,
+      "category": "DOM",
+      "listedAt": "2026-09-17",
+      "lastModifiedAt": "2026-12-16",
+      "firstSeenAt": "2026-12-16",
       "daysOnMarket": 90,
       "dataSource": "asari"
     },
@@ -16977,30 +17001,6 @@
       "firstSeenAt": "2026-09-18",
       "daysOnMarket": 89,
       "dataSource": "asari"
-    },
-    {
-      "signature": "339/6093/ODS",
-      "title": "Dom w Rogoźnie",
-      "city": "ROGOŹNO",
-      "pricePln": 469000,
-      "category": "DOM",
-      "listedAt": "2026-09-22",
-      "lastModifiedAt": "2026-09-24",
-      "firstSeenAt": "2026-09-24",
-      "daysOnMarket": 85,
-      "dataSource": "asari"
-    },
-    {
-      "signature": "455/6093/OMS",
-      "title": "Jasne 3 pokoje z balkonem | 51,93 m² | Wągrowiec",
-      "city": "WĄGROWIEC",
-      "pricePln": 518000,
-      "category": "MIESZKANIE",
-      "listedAt": "2026-09-23",
-      "lastModifiedAt": "2026-11-30",
-      "firstSeenAt": "2026-09-23",
-      "daysOnMarket": 84,
-      "dataSource": "asari"
     }
   ],
   "velocity": {
@@ -17009,7 +17009,7 @@
         "label": "0–7 dni (świeże)",
         "min": 0,
         "max": 7,
-        "count": 1
+        "count": 3
       },
       {
         "label": "8–30 dni",
@@ -17021,7 +17021,7 @@
         "label": "31–90 dni",
         "min": 31,
         "max": 90,
-        "count": 14
+        "count": 16
       },
       {
         "label": "91–180 dni",
@@ -17036,18 +17036,18 @@
         "count": 28
       }
     ],
-    "avgDaysOnMarket": 230,
-    "medianDaysOnMarket": 134,
+    "avgDaysOnMarket": 219,
+    "medianDaysOnMarket": 119,
     "avgDaysToRemoval": 130,
     "totalRemoved": 105
   },
   "agents": [
     {
       "name": "Danuta Majchrzak",
-      "activeOffers": 66,
-      "avgActivePrice": 424045,
+      "activeOffers": 70,
+      "avgActivePrice": 423267,
       "medianActivePrice": 299000,
-      "totalActiveValue": 27986994,
+      "totalActiveValue": 29628694,
       "removedOffers": 105,
       "avgDaysToRemoval": 130
     }
@@ -17056,10 +17056,10 @@
     "byCity": [
       {
         "key": "WĄGROWIEC",
-        "count": 17,
-        "avgPrice": 488727,
-        "medianPrice": 439000,
-        "avgPricePerM2": 5573
+        "count": 20,
+        "avgPrice": 497418,
+        "medianPrice": 464500,
+        "avgPricePerM2": 5680
       },
       {
         "key": "ROGOŹNO",
@@ -17254,10 +17254,17 @@
       },
       {
         "key": "Dębińska (WĄGROWIEC)",
+        "count": 4,
+        "avgPrice": 710000,
+        "medianPrice": 750000,
+        "avgPricePerM2": 7594
+      },
+      {
+        "key": "Gnieźnieńska (WĄGROWIEC)",
         "count": 2,
-        "avgPrice": 670000,
-        "medianPrice": 670000,
-        "avgPricePerM2": 7929
+        "avgPrice": 103500,
+        "medianPrice": 103500,
+        "avgPricePerM2": 2280
       },
       {
         "key": "Przepadek (NIENAWISZCZ)",
@@ -17393,13 +17400,6 @@
         "avgPricePerM2": 5071
       },
       {
-        "key": "Gnieźnieńska (WĄGROWIEC)",
-        "count": 1,
-        "avgPrice": 67000,
-        "medianPrice": 67000,
-        "avgPricePerM2": 225
-      },
-      {
         "key": "Klasztorna (WĄGROWIEC)",
         "count": 1,
         "avgPrice": 419000,
@@ -17444,6 +17444,58 @@
     ]
   },
   "recentEvents": [
+    {
+      "type": "title_changed",
+      "date": "2026-12-16",
+      "signature": "334/6093/ODS",
+      "title": "Dom w stanie deweloperskim Osada blisko lasu",
+      "city": "WĄGROWIEC",
+      "from": "DOM · WĄGROWIEC",
+      "to": "Dom w stanie deweloperskim Osada blisko lasu"
+    },
+    {
+      "type": "title_changed",
+      "date": "2026-12-16",
+      "signature": "336/6093/ODS",
+      "title": "Dom w stanie deweloperskim Osada blisko lasu",
+      "city": "WĄGROWIEC",
+      "from": "DOM · WĄGROWIEC",
+      "to": "Dom w stanie deweloperskim Osada blisko lasu"
+    },
+    {
+      "type": "offer_added",
+      "date": "2026-12-16",
+      "effectiveDate": "2026-12-16",
+      "isBootstrap": false,
+      "signature": "472/6093/OMS",
+      "title": "Kawalerka w centrum Wągrowca | Gnieźnieńska",
+      "city": "WĄGROWIEC",
+      "category": "MIESZKANIE",
+      "transaction": "SPRZEDAŻ",
+      "pricePln": 140000,
+      "areaM2": 32.3,
+      "rooms": 1,
+      "agentName": "Danuta Majchrzak",
+      "listedAt": "2026-12-16",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "type": "offer_added",
+      "date": "2026-12-16",
+      "effectiveDate": "2026-12-15",
+      "isBootstrap": false,
+      "signature": "117/6093/OMW",
+      "title": "Do wynajęcia przytulne 2 pokoje Wegnera Wągrowiec",
+      "city": "WĄGROWIEC",
+      "category": "MIESZKANIE",
+      "transaction": "WYNAJEM",
+      "pricePln": 1700,
+      "areaM2": 40.89,
+      "rooms": 2,
+      "agentName": "Danuta Majchrzak",
+      "listedAt": "2026-12-15",
+      "firstSeenAt": "2026-12-16"
+    },
     {
       "type": "offer_added",
       "date": "2026-12-11",
@@ -17692,6 +17744,6 @@
       "daysOnMarket": 9
     }
   ],
-  "totalEventsLogged": 557,
-  "bootstrapEvents": 285
+  "totalEventsLogged": 563,
+  "bootstrapEvents": 287
 }

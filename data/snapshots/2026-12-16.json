@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T02:30:44.097Z",
+  "generatedAt": "2026-12-16T17:27:31.235Z",
   "source": "/home/runner/work/dandom-market-stats-backup/dandom-market-stats-backup/strona-dan-dom/asari-export",
-  "offerCount": 66,
+  "offerCount": 70,
   "offers": [
     {
       "signature": "128/6093/OGS",
@@ -975,7 +975,7 @@
     },
     {
       "signature": "334/6093/ODS",
-      "title": "DOM · WĄGROWIEC",
+      "title": "Dom w stanie deweloperskim Osada blisko lasu",
       "category": "DOM",
       "transaction": "SPRZEDAŻ",
       "status": "AKTUALNA",
@@ -989,12 +989,12 @@
       "floor": null,
       "agentName": "Danuta Majchrzak",
       "listedAt": "2026-09-17",
-      "lastModifiedAt": "2026-12-01",
+      "lastModifiedAt": "2026-12-16",
       "firstSeenAt": "2026-10-12"
     },
     {
       "signature": "336/6093/ODS",
-      "title": "DOM · WĄGROWIEC",
+      "title": "Dom w stanie deweloperskim Osada blisko lasu",
       "category": "DOM",
       "transaction": "SPRZEDAŻ",
       "status": "AKTUALNA",
@@ -1008,7 +1008,7 @@
       "floor": null,
       "agentName": "Danuta Majchrzak",
       "listedAt": "2026-09-17",
-      "lastModifiedAt": "2026-10-12",
+      "lastModifiedAt": "2026-12-16",
       "firstSeenAt": "2026-10-12"
     },
     {
@@ -1257,6 +1257,82 @@
       "listedAt": "2026-12-10",
       "lastModifiedAt": "2026-12-10",
       "firstSeenAt": "2026-12-10"
+    },
+    {
+      "signature": "472/6093/OMS",
+      "title": "Kawalerka w centrum Wągrowca | Gnieźnieńska",
+      "category": "MIESZKANIE",
+      "transaction": "SPRZEDAŻ",
+      "status": "AKTUALNA",
+      "city": "WĄGROWIEC",
+      "district": "Gnieźnieńska",
+      "locationLabel": "Gnieźnieńska, WĄGROWIEC",
+      "pricePln": 140000,
+      "pricePerM2": 4334,
+      "areaM2": 32.3,
+      "rooms": 1,
+      "floor": 0,
+      "agentName": "Danuta Majchrzak",
+      "listedAt": "2026-12-16",
+      "lastModifiedAt": "2026-12-16",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "signature": "117/6093/OMW",
+      "title": "Do wynajęcia przytulne 2 pokoje Wegnera Wągrowiec",
+      "category": "MIESZKANIE",
+      "transaction": "WYNAJEM",
+      "status": "AKTUALNA",
+      "city": "WĄGROWIEC",
+      "district": "Ignacego Wegnera",
+      "locationLabel": "Ignacego Wegnera, WĄGROWIEC",
+      "pricePln": 1700,
+      "pricePerM2": 42,
+      "areaM2": 40.89,
+      "rooms": 2,
+      "floor": 3,
+      "agentName": "Danuta Majchrzak",
+      "listedAt": "2026-12-15",
+      "lastModifiedAt": "2026-12-16",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "signature": "335/6093/ODS",
+      "title": "Stan deweloperski Osada dom blisko lasu",
+      "category": "DOM",
+      "transaction": "SPRZEDAŻ",
+      "status": "AKTUALNA",
+      "city": "WĄGROWIEC",
+      "district": "Dębińska",
+      "locationLabel": "Dębińska, WĄGROWIEC",
+      "pricePln": 740000,
+      "pricePerM2": 7436,
+      "areaM2": 99.52,
+      "rooms": 4,
+      "floor": null,
+      "agentName": "Danuta Majchrzak",
+      "listedAt": "2026-09-17",
+      "lastModifiedAt": "2026-12-16",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "signature": "338/6093/ODS",
+      "title": "Dom w stanie deweloperskim Osada blisko las",
+      "category": "DOM",
+      "transaction": "SPRZEDAŻ",
+      "status": "AKTUALNA",
+      "city": "WĄGROWIEC",
+      "district": "Dębińska",
+      "locationLabel": "Dębińska, WĄGROWIEC",
+      "pricePln": 760000,
+      "pricePerM2": 7081,
+      "areaM2": 107.33,
+      "rooms": 4,
+      "floor": null,
+      "agentName": "Danuta Majchrzak",
+      "listedAt": "2026-09-17",
+      "lastModifiedAt": "2026-12-16",
+      "firstSeenAt": "2026-12-16"
     }
   ]
 }
